@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="fundar — tráfego pago com base sólida. Faça o diagnóstico em 5 perguntas e veja o nível da base do seu negócio." />
+<link rel="icon" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIxMjQgODQuOCAxMjggMjA2LjQiPgoKPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjMEIwQjBCIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gMTU2IDk0LjM5ODQzOCBMIDIyMCA5NC4zOTg0MzggTCAyMjAgODQuODAwNzgxIEwgMTU2IDg0LjgwMDc4MSBaIE0gMTU2IDk0LjM5ODQzOCAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjMEIwQjBCIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gMTcyIDI0My4xOTkyMTkgTCAyMDQgMjQzLjE5OTIxOSBMIDIwNCA5OS4xOTkyMTkgTCAxNzIgOTkuMTk5MjE5IFogTSAxNzIgMjQzLjE5OTIxOSAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjMEIwQjBCIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gMTU2IDI1OS4xOTkyMTkgTCAyMjAgMjU5LjE5OTIxOSBMIDIyMCAyNDkuNjAxNTYyIEwgMTU2IDI0OS42MDE1NjIgWiBNIDE1NiAyNTkuMTk5MjE5ICIvPgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiMwQjBCMEIiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxNDAgMjc1LjE5OTIxOSBMIDIzNiAyNzUuMTk5MjE5IEwgMjM2IDI2NS42MDE1NjIgTCAxNDAgMjY1LjYwMTU2MiBaIE0gMTQwIDI3NS4xOTkyMTkgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iIzBCMEIwQiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDEyNCAyOTEuMTk5MjE5IEwgMjUyIDI5MS4xOTkyMTkgTCAyNTIgMjgxLjYwMTU2MiBMIDEyNCAyODEuNjAxNTYyIFogTSAxMjQgMjkxLjE5OTIxOSAiLz4KPC9zdmc+Cg==" />
+<title>fundar — tráfego pago com base sólida</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --preto:#0B0B0B;
+    --grafite:#2E2E2E;
+    --cinza:#8A8A86;
+    --pedra:#E6E6E2;
+    --branco:#FFFFFF;
+    --linha:#D9D9D4;
+    --max:1060px;
+  }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0;
+    font-family:"Archivo", Arial, sans-serif;
+    background:var(--pedra);
+    color:var(--preto);
+    font-size:16px;
+    line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,p,ul,ol,figure{ margin:0; }
+  ul,ol{ padding:0; list-style:none; }
+  img{ display:block; }
+  a{ color:inherit; }
+  button{ font-family:inherit; cursor:pointer; }
+  :focus-visible{ outline:2px solid var(--preto); outline-offset:3px; }
+  .dark :focus-visible{ outline-color:var(--branco); }
+
+  .wrap{ max-width:var(--max); margin:0 auto; padding:0 24px; }
+
+  /* ---------- topo ---------- */
+  .topo{
+    display:flex; align-items:center; justify-content:space-between; gap:16px;
+    padding:20px 0 18px;
+    border-bottom:1px solid var(--linha);
+  }
+  .topo .logo{ height:44px; width:auto; }
+  .topo a.cta-topo{
+    font-size:14px; font-weight:600; text-decoration:none;
+    border:1px solid var(--preto); padding:10px 18px; min-height:44px;
+    display:inline-flex; align-items:center;
+  }
+  .topo a.cta-topo:hover{ background:var(--preto); color:var(--branco); }
+
+  /* ---------- hero ---------- */
+  .hero{ background:var(--preto); color:var(--branco); }
+  .hero-in{ padding-top:64px; padding-bottom:72px; }
+  .hero .logo-b{ height:56px; width:auto; margin-bottom:56px; }
+  .manifesto{
+    font-family:Georgia, "Times New Roman", serif; font-style:italic;
+    font-size:clamp(20px, 3.4vw, 27px); line-height:1.4; color:var(--branco);
+    max-width:560px;
+  }
+  .hero h1{
+    font-size:clamp(38px, 6.4vw, 64px); line-height:1.04; font-weight:800;
+    letter-spacing:-0.01em; max-width:720px; margin-top:22px;
+  }
+  .hero .sub{
+    margin-top:22px; font-size:clamp(16px, 2.2vw, 19px); line-height:1.6;
+    color:#C9C9C4; max-width:600px;
+  }
+  .hero-acoes{ margin-top:36px; display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    min-height:52px; padding:14px 26px; font-size:16px; font-weight:700;
+    text-decoration:none; border:1px solid transparent;
+  }
+  .btn-branco{ background:var(--branco); color:var(--preto); border-color:var(--branco); }
+  .btn-branco:hover{ background:var(--pedra); border-color:var(--pedra); }
+  .btn-preto{ background:var(--preto); color:var(--branco); border-color:var(--preto); }
+  .btn-preto:hover{ background:var(--grafite); }
+  .btn-linha{ background:transparent; color:var(--preto); border-color:var(--preto); }
+  .btn-linha:hover{ background:var(--preto); color:var(--branco); }
+  .hero .nota{ margin-top:16px; font-size:14px; color:var(--cinza); }
+  .hero-numeros{
+    margin-top:56px; padding-top:28px; border-top:1px solid var(--grafite);
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:24px;
+  }
+  .hero-numeros strong{ display:block; font-size:26px; font-weight:800; }
+  .hero-numeros span{ display:block; margin-top:4px; font-size:14px; color:var(--cinza); line-height:1.45; }
+
+  /* ---------- secoes ---------- */
+  section.bloco{ padding:72px 0; }
+  .rotulo{
+    font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--cinza); margin-bottom:14px;
+  }
+  h2.titulo{ font-size:clamp(28px, 4.4vw, 40px); line-height:1.12; font-weight:800; max-width:640px; }
+  .intro{ margin-top:14px; font-size:17px; color:var(--grafite); max-width:620px; }
+
+  .duas-col{ display:grid; grid-template-columns:1fr 1fr; gap:56px; margin-top:44px; }
+  .col h3{ font-size:19px; font-weight:700; padding-bottom:14px; border-bottom:2px solid var(--preto); }
+  .col.nao h3{ border-bottom-color:var(--linha); color:var(--grafite); }
+  .col li{
+    display:flex; gap:12px; align-items:flex-start;
+    padding:14px 0; border-bottom:1px solid var(--pedra); font-size:16px;
+  }
+  .col li svg{ flex:0 0 auto; margin-top:3px; }
+  .col li span{ color:var(--grafite); }
+  .col li span strong{ color:var(--preto); font-weight:600; }
+
+  .fundo-pedra{ background:var(--branco); }
+  .fundo-pedra .col li{ border-bottom-color:#D5D5CF; }
+
+  /* processo */
+  .passos{ margin-top:44px; border-top:1px solid var(--linha); }
+  .passo{
+    display:grid; grid-template-columns:72px 240px 1fr; gap:24px; align-items:baseline;
+    padding:28px 0; border-bottom:1px solid var(--linha);
+  }
+  .passo .num{ font-size:30px; font-weight:800; color:var(--cinza); }
+  .passo h3{ font-size:21px; font-weight:700; }
+  .passo p{ font-size:16px; color:var(--grafite); max-width:520px; }
+
+  /* piloto */
+  .piloto-grid{ display:grid; grid-template-columns:1.1fr .9fr; gap:56px; margin-top:44px; align-items:start; }
+  .piloto-lista li{
+    display:flex; gap:12px; align-items:flex-start; padding:13px 0;
+    border-bottom:1px solid var(--pedra); font-size:16px; color:var(--grafite);
+  }
+  .piloto-lista li svg{ flex:0 0 auto; margin-top:3px; }
+  .piloto-lista li strong{ color:var(--preto); font-weight:600; }
+  .piloto-fecho{ background:var(--preto); color:var(--branco); padding:32px; }
+  .piloto-fecho .simbolo-b{ height:52px; width:auto; margin-bottom:22px; }
+  .piloto-fecho p{ font-size:17px; line-height:1.6; color:#D8D8D2; }
+  .piloto-fecho p strong{ color:var(--branco); }
+  .piloto-fecho .btn{ margin-top:24px; width:100%; }
+
+  /* ---------- quiz ---------- */
+  .quiz-secao{ background:var(--preto); color:var(--branco); }
+  .quiz-secao .rotulo{ color:var(--cinza); }
+  .quiz-secao .intro{ color:#C9C9C4; }
+  .quiz-caixa{
+    margin-top:44px; background:var(--branco); color:var(--preto);
+    padding:36px; max-width:760px;
+  }
+  .quiz-topo{ display:flex; justify-content:space-between; align-items:baseline; gap:16px; }
+  .quiz-etapa{ font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--cinza); }
+  .quiz-tempo{ font-size:13px; color:var(--cinza); }
+  .barra{ height:4px; background:var(--pedra); margin:16px 0 30px; }
+  .barra i{ display:block; height:100%; background:var(--preto); width:0; transition:width .35s ease; }
+  .quiz-caixa h3.pergunta{ font-size:clamp(22px, 3.4vw, 28px); line-height:1.25; font-weight:800; }
+  .quiz-caixa .ajuda{ margin-top:8px; font-size:15px; color:var(--grafite); }
+  .opcoes{ margin-top:26px; display:grid; gap:10px; }
+  .opcao{
+    display:flex; align-items:center; gap:14px; text-align:left; width:100%;
+    min-height:56px; padding:14px 18px; font-size:16px; font-weight:500;
+    background:var(--branco); border:1px solid var(--linha); color:var(--preto);
+  }
+  .opcao:hover{ border-color:var(--preto); }
+  .opcao .letra{
+    flex:0 0 auto; width:30px; height:30px; border:1px solid var(--linha);
+    display:inline-flex; align-items:center; justify-content:center;
+    font-size:13px; font-weight:700; color:var(--grafite);
+  }
+  .opcao.sel{ border:2px solid var(--preto); padding:13px 17px; }
+  .opcao.sel .letra{ background:var(--preto); color:var(--branco); border-color:var(--preto); }
+  .quiz-nav{ margin-top:28px; display:flex; justify-content:space-between; align-items:center; gap:14px; }
+  .btn-voltar{
+    background:none; border:none; font-size:15px; font-weight:600; color:var(--grafite);
+    min-height:48px; padding:10px 6px; display:inline-flex; align-items:center; gap:8px;
+  }
+  .btn-voltar:hover{ color:var(--preto); }
+  .btn-voltar[hidden]{ visibility:hidden; display:inline-flex; }
+  .quiz-inicio p{ font-size:17px; color:var(--grafite); max-width:540px; }
+  .quiz-inicio .btn{ margin-top:26px; }
+  .quiz-inicio ul{ margin-top:26px; border-top:1px solid var(--pedra); }
+  .quiz-inicio li{ padding:11px 0; border-bottom:1px solid var(--pedra); font-size:15px; color:var(--grafite); display:flex; gap:10px; }
+  .quiz-inicio li strong{ color:var(--preto); font-weight:600; }
+
+  /* resultado */
+  .res-nivel{ border-top:2px solid var(--preto); padding-top:24px; }
+  .res-nivel .de{ font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--cinza); }
+  .res-nivel h3{ font-size:clamp(26px, 4vw, 34px); font-weight:800; line-height:1.15; margin-top:8px; }
+  .res-nivel p{ margin-top:10px; font-size:16px; color:var(--grafite); max-width:560px; }
+  .res-escala{ display:flex; gap:6px; margin-top:20px; }
+  .res-escala i{ height:8px; flex:1; background:var(--pedra); }
+  .res-escala i.on{ background:var(--preto); }
+  .res-escala-leg{ display:flex; justify-content:space-between; font-size:12px; color:var(--cinza); margin-top:8px; }
+  .camadas{ margin-top:34px; border-top:1px solid var(--linha); }
+  .camada{
+    display:grid; grid-template-columns:34px 170px 110px 1fr; gap:16px; align-items:baseline;
+    padding:18px 0; border-bottom:1px solid var(--linha);
+  }
+  .camada .n{ font-weight:800; color:var(--cinza); font-size:18px; }
+  .camada h4{ font-size:16px; font-weight:700; }
+  .camada .st{ font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+  .camada .st.falta{ color:var(--preto); }
+  .camada .st.metade{ color:var(--grafite); }
+  .camada .st.ok{ color:var(--cinza); }
+  .camada p{ font-size:14.5px; color:var(--grafite); line-height:1.5; }
+  .res-proximo{ margin-top:30px; background:var(--branco); padding:24px; }
+  .res-proximo .de{ font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--grafite); }
+  .res-proximo p{ margin-top:8px; font-size:16.5px; line-height:1.6; }
+  .res-resumo{ margin-top:26px; }
+  .res-resumo h4{ font-size:14px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--cinza); margin-bottom:6px; }
+  .res-resumo li{ display:flex; justify-content:space-between; gap:20px; padding:9px 0; border-bottom:1px solid var(--pedra); font-size:14.5px; }
+  .res-resumo li span:first-child{ color:var(--cinza); flex:0 0 auto; }
+  .res-resumo li span:last-child{ font-weight:600; text-align:right; }
+  .res-form{ margin-top:28px; display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .res-form label{ display:block; font-size:13px; font-weight:600; color:var(--grafite); margin-bottom:6px; }
+  .res-form input{
+    width:100%; min-height:52px; padding:12px 14px; font-size:16px; font-family:inherit;
+    border:1px solid var(--linha); background:var(--branco); color:var(--preto); border-radius:0;
+    box-sizing:border-box;
+  }
+  .res-form input:focus{ border-color:var(--preto); outline:none; }
+  .res-acoes{ margin-top:22px; display:grid; gap:10px; }
+  .res-acoes .btn{ width:100%; }
+  .btn-whats{ background:#128C4A; color:#fff; border-color:#128C4A; }
+  .btn-whats:hover{ background:#0E733D; border-color:#0E733D; }
+  .res-acoes .micro{ font-size:13px; color:var(--cinza); text-align:center; }
+  .link-refazer{
+    background:none; border:none; font-size:15px; font-weight:600; color:var(--grafite);
+    min-height:48px; text-decoration:underline; text-underline-offset:3px;
+  }
+  .link-refazer:hover{ color:var(--preto); }
+
+  /* valores + rodape */
+  .valores{ display:grid; grid-template-columns:repeat(2, 1fr); gap:0 56px; margin-top:40px; }
+  .valor{ padding:20px 0; border-top:1px solid var(--linha); }
+  .valor h3{ font-size:17px; font-weight:700; }
+  .valor p{ margin-top:4px; font-size:15px; color:var(--grafite); }
+  footer{ background:var(--preto); color:var(--branco); padding:48px 0 40px; }
+  footer .logo-b{ height:40px; width:auto; }
+  footer .frase{
+    font-family:Georgia, "Times New Roman", serif; font-style:italic;
+    font-size:19px; margin-top:22px; color:#D8D8D2; max-width:440px; line-height:1.5;
+  }
+  footer .fim{
+    margin-top:36px; padding-top:20px; border-top:1px solid var(--grafite);
+    display:flex; flex-wrap:wrap; gap:8px 28px; font-size:13.5px; color:var(--cinza);
+  }
+
+  @media (max-width:760px){
+    .hero-in{ padding-top:48px; padding-bottom:56px; }
+    .hero .logo-b{ height:46px; margin-bottom:44px; }
+    .hero-numeros{ grid-template-columns:1fr; gap:18px; }
+    section.bloco{ padding:52px 0; }
+    .duas-col{ grid-template-columns:1fr; gap:40px; }
+    .passo{ grid-template-columns:48px 1fr; gap:6px 16px; }
+    .passo p{ grid-column:2; }
+    .piloto-grid{ grid-template-columns:1fr; gap:36px; }
+    .quiz-caixa{ padding:26px 20px; }
+    .camada{ grid-template-columns:28px 1fr; gap:4px 12px; }
+    .camada .st{ grid-column:2; }
+    .camada p{ grid-column:2; }
+    .res-form{ grid-template-columns:1fr; }
+    .valores{ grid-template-columns:1fr; }
+    .topo .logo{ height:36px; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    .barra i{ transition:none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="topo">
+    <img class="logo" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSI4MS43IDg4LjUgNDM0IDE3Ni44Ij4KPGRlZnM+CjxnPgo8ZyBpZD0iZ2x5cGgtMC0wIj4KPHBhdGggZD0iTSA4LjkyMTg3NSAwIEwgOC45MjE4NzUgLTQ2LjI1IEwgMC45NTMxMjUgLTQ2LjI1IEwgMC45NTMxMjUgLTUzLjI2NTYyNSBMIDguOTIxODc1IC01My4yNjU2MjUgTCA4LjkyMTg3NSAtNTguOTM3NSBDIDguOTIxODc1IC02Mi41MTk1MzEgOS4yMzgyODEgLTY1LjE3OTY4OCA5Ljg3NSAtNjYuOTIxODc1IEMgMTAuNzUgLTY5LjI1MzkwNiAxMi4yODEyNSAtNzEuMTQ4NDM4IDE0LjQ2ODc1IC03Mi42MDkzNzUgQyAxNi42NTYyNSAtNzQuMDY2NDA2IDE5LjcyMjY1NiAtNzQuNzk2ODc1IDIzLjY3MTg3NSAtNzQuNzk2ODc1IEMgMjYuMjEwOTM4IC03NC43OTY4NzUgMjkuMDIzNDM4IC03NC40OTIxODggMzIuMTA5Mzc1IC03My44OTA2MjUgTCAzMC43NSAtNjYuMDE1NjI1IEMgMjguODc1IC02Ni4zNDc2NTYgMjcuMTAxNTYyIC02Ni41MTU2MjUgMjUuNDM3NSAtNjYuNTE1NjI1IEMgMjIuNjg3NSAtNjYuNTE1NjI1IDIwLjc0MjE4OCAtNjUuOTI1NzgxIDE5LjYwOTM3NSAtNjQuNzUgQyAxOC40NzI2NTYgLTYzLjU4MjAzMSAxNy45MDYyNSAtNjEuMzk0NTMxIDE3LjkwNjI1IC01OC4xODc1IEwgMTcuOTA2MjUgLTUzLjI2NTYyNSBMIDI4LjI5Njg3NSAtNTMuMjY1NjI1IEwgMjguMjk2ODc1IC00Ni4yNSBMIDE3LjkwNjI1IC00Ni4yNSBMIDE3LjkwNjI1IDAgWiBNIDguOTIxODc1IDAgIi8+CjwvZz4KPGcgaWQ9ImdseXBoLTAtMSI+CjxwYXRoIGQ9Ik0gNDEuNjg3NSAwIEwgNDEuNjg3NSAtNy44MjgxMjUgQyAzNy41MzkwNjIgLTEuODA0Njg4IDMxLjkwNjI1IDEuMjAzMTI1IDI0Ljc4MTI1IDEuMjAzMTI1IEMgMjEuNjMyODEyIDEuMjAzMTI1IDE4LjY5NTMxMiAwLjYwMTU2MiAxNS45Njg3NSAtMC41OTM3NSBDIDEzLjI1IC0xLjgwMDc4MSAxMS4yMjY1NjIgLTMuMzE2NDA2IDkuOTA2MjUgLTUuMTQwNjI1IEMgOC41ODIwMzEgLTYuOTYwOTM4IDcuNjU2MjUgLTkuMTk1MzEyIDcuMTI1IC0xMS44NDM3NSBDIDYuNzU3ODEyIC0xMy42MTMyODEgNi41NzgxMjUgLTE2LjQyMTg3NSA2LjU3ODEyNSAtMjAuMjY1NjI1IEwgNi41NzgxMjUgLTUzLjI2NTYyNSBMIDE1LjU5Mzc1IC01My4yNjU2MjUgTCAxNS41OTM3NSAtMjMuNzM0Mzc1IEMgMTUuNTkzNzUgLTE5LjAxNTYyNSAxNS43ODEyNSAtMTUuODM1OTM4IDE2LjE1NjI1IC0xNC4yMDMxMjUgQyAxNi43MTg3NSAtMTEuODI4MTI1IDE3LjkxNDA2MiAtOS45NjA5MzggMTkuNzUgLTguNjA5Mzc1IEMgMjEuNTkzNzUgLTcuMjUzOTA2IDIzLjg3NSAtNi41NzgxMjUgMjYuNTkzNzUgLTYuNTc4MTI1IEMgMjkuMzAwNzgxIC02LjU3ODEyNSAzMS44MzU5MzggLTcuMjY5NTMxIDM0LjIwMzEyNSAtOC42NTYyNSBDIDM2LjU3ODEyNSAtMTAuMDM5MDYyIDM4LjI1NzgxMiAtMTEuOTI1NzgxIDM5LjI1IC0xNC4zMTI1IEMgNDAuMjM4MjgxIC0xNi43MDcwMzEgNDAuNzM0Mzc1IC0yMC4xNzk2ODggNDAuNzM0Mzc1IC0yNC43MzQzNzUgTCA0MC43MzQzNzUgLTUzLjI2NTYyNSBMIDQ5Ljc2NTYyNSAtNTMuMjY1NjI1IEwgNDkuNzY1NjI1IDAgWiBNIDQxLjY4NzUgMCAiLz4KPC9nPgo8ZyBpZD0iZ2x5cGgtMC0yIj4KPHBhdGggZD0iTSA2Ljc2NTYyNSAwIEwgNi43NjU2MjUgLTUzLjI2NTYyNSBMIDE0LjkwNjI1IC01My4yNjU2MjUgTCAxNC45MDYyNSAtNDUuNzAzMTI1IEMgMTguODEyNSAtNTEuNTU0Njg4IDI0LjQ2MDkzOCAtNTQuNDg0Mzc1IDMxLjg1OTM3NSAtNTQuNDg0Mzc1IEMgMzUuMDY2NDA2IC01NC40ODQzNzUgMzguMDE1NjI1IC01My45MDYyNSA0MC43MDMxMjUgLTUyLjc1IEMgNDMuMzk4NDM4IC01MS41OTM3NSA0NS40MTQwNjIgLTUwLjA3ODEyNSA0Ni43NSAtNDguMjAzMTI1IEMgNDguMDkzNzUgLTQ2LjMyODEyNSA0OS4wMzEyNSAtNDQuMTAxNTYyIDQ5LjU2MjUgLTQxLjUzMTI1IEMgNDkuODk0NTMxIC0zOS44NjMyODEgNTAuMDYyNSAtMzYuOTM3NSA1MC4wNjI1IC0zMi43NSBMIDUwLjA2MjUgMCBMIDQxLjAzMTI1IDAgTCA0MS4wMzEyNSAtMzIuNDA2MjUgQyA0MS4wMzEyNSAtMzYuMDgyMDMxIDQwLjY3NTc4MSAtMzguODMyMDMxIDM5Ljk2ODc1IC00MC42NTYyNSBDIDM5LjI2OTUzMSAtNDIuNDc2NTYyIDM4LjAyMzQzOCAtNDMuOTI5Njg4IDM2LjIzNDM3NSAtNDUuMDE1NjI1IEMgMzQuNDUzMTI1IC00Ni4xMDkzNzUgMzIuMzU5Mzc1IC00Ni42NTYyNSAyOS45NTMxMjUgLTQ2LjY1NjI1IEMgMjYuMDk3NjU2IC00Ni42NTYyNSAyMi43NzM0MzggLTQ1LjQyOTY4OCAxOS45ODQzNzUgLTQyLjk4NDM3NSBDIDE3LjE5MTQwNiAtNDAuNTQ2ODc1IDE1Ljc5Njg3NSAtMzUuOTE0MDYyIDE1Ljc5Njg3NSAtMjkuMDkzNzUgTCAxNS43OTY4NzUgMCBaIE0gNi43NjU2MjUgMCAiLz4KPC9nPgo8ZyBpZD0iZ2x5cGgtMC0zIj4KPHBhdGggZD0iTSA0MS4zMjgxMjUgMCBMIDQxLjMyODEyNSAtNi43MTg3NSBDIDM3Ljk1MzEyNSAtMS40Mzc1IDMyLjk4ODI4MSAxLjIwMzEyNSAyNi40Mzc1IDEuMjAzMTI1IEMgMjIuMTg3NSAxLjIwMzEyNSAxOC4yODEyNSAwLjAzNTE1NjIgMTQuNzE4NzUgLTIuMjk2ODc1IEMgMTEuMTU2MjUgLTQuNjQwNjI1IDguMzk0NTMxIC03LjkxMDE1NiA2LjQzNzUgLTEyLjEwOTM3NSBDIDQuNDg4MjgxIC0xNi4zMDQ2ODggMy41MTU2MjUgLTIxLjEzMjgxMiAzLjUxNTYyNSAtMjYuNTkzNzUgQyAzLjUxNTYyNSAtMzEuOTA2MjUgNC4zOTg0MzggLTM2LjcyNjU2MiA2LjE3MTg3NSAtNDEuMDYyNSBDIDcuOTQxNDA2IC00NS4zOTQ1MzEgMTAuNTk3NjU2IC00OC43MTA5MzggMTQuMTQwNjI1IC01MS4wMTU2MjUgQyAxNy42OTE0MDYgLTUzLjMyODEyNSAyMS42NTYyNSAtNTQuNDg0Mzc1IDI2LjAzMTI1IC01NC40ODQzNzUgQyAyOS4yMzgyODEgLTU0LjQ4NDM3NSAzMi4wOTc2NTYgLTUzLjgwNDY4OCAzNC42MDkzNzUgLTUyLjQ1MzEyNSBDIDM3LjExNzE4OCAtNTEuMDk3NjU2IDM5LjE2MDE1NiAtNDkuMzMyMDMxIDQwLjczNDM3NSAtNDcuMTU2MjUgTCA0MC43MzQzNzUgLTczLjU0Njg3NSBMIDQ5LjcxODc1IC03My41NDY4NzUgTCA0OS43MTg3NSAwIFogTSAxMi43OTY4NzUgLTI2LjU5Mzc1IEMgMTIuNzk2ODc1IC0xOS43Njk1MzEgMTQuMjM0Mzc1IC0xNC42NjQwNjIgMTcuMTA5Mzc1IC0xMS4yODEyNSBDIDE5Ljk4NDM3NSAtNy45MDYyNSAyMy4zNzUgLTYuMjE4NzUgMjcuMjgxMjUgLTYuMjE4NzUgQyAzMS4yMjY1NjIgLTYuMjE4NzUgMzQuNTgyMDMxIC03LjgzMjAzMSAzNy4zNDM3NSAtMTEuMDYyNSBDIDQwLjEwMTU2MiAtMTQuMjg5MDYyIDQxLjQ4NDM3NSAtMTkuMjEwOTM4IDQxLjQ4NDM3NSAtMjUuODI4MTI1IEMgNDEuNDg0Mzc1IC0zMy4xMTcxODggNDAuMDc4MTI1IC0zOC40Njg3NSAzNy4yNjU2MjUgLTQxLjg3NSBDIDM0LjQ2MDkzOCAtNDUuMjg5MDYyIDMxLjAwMzkwNiAtNDcgMjYuODkwNjI1IC00NyBDIDIyLjg3ODkwNiAtNDcgMTkuNTIzNDM4IC00NS4zNTkzNzUgMTYuODI4MTI1IC00Mi4wNzgxMjUgQyAxNC4xNDA2MjUgLTM4LjgwNDY4OCAxMi43OTY4NzUgLTMzLjY0NDUzMSAxMi43OTY4NzUgLTI2LjU5Mzc1IFogTSAxMi43OTY4NzUgLTI2LjU5Mzc1ICIvPgo8L2c+CjxnIGlkPSJnbHlwaC0wLTQiPgo8cGF0aCBkPSJNIDQxLjUzMTI1IC02LjU3ODEyNSBDIDM4LjE4NzUgLTMuNzM0Mzc1IDM0Ljk2ODc1IC0xLjcyMjY1NiAzMS44NzUgLTAuNTQ2ODc1IEMgMjguNzgxMjUgMC42MTcxODggMjUuNDYwOTM4IDEuMjAzMTI1IDIxLjkyMTg3NSAxLjIwMzEyNSBDIDE2LjA2NjQwNiAxLjIwMzEyNSAxMS41NjY0MDYgLTAuMjIyNjU2IDguNDIxODc1IC0zLjA3ODEyNSBDIDUuMjg1MTU2IC01Ljk0MTQwNiAzLjcxODc1IC05LjU5NzY1NiAzLjcxODc1IC0xNC4wNDY4NzUgQyAzLjcxODc1IC0xNi42NDg0MzggNC4zMTI1IC0xOS4wMzEyNSA1LjUgLTIxLjE4NzUgQyA2LjY4NzUgLTIzLjM0Mzc1IDguMjM4MjgxIC0yNS4wNzAzMTIgMTAuMTU2MjUgLTI2LjM3NSBDIDEyLjA4MjAzMSAtMjcuNjg3NSAxNC4yNSAtMjguNjc1NzgxIDE2LjY1NjI1IC0yOS4zNDM3NSBDIDE4LjQyNTc4MSAtMjkuODEyNSAyMS4xMDE1NjIgLTMwLjI2NTYyNSAyNC42ODc1IC0zMC43MDMxMjUgQyAzMS45Njg3NSAtMzEuNTY2NDA2IDM3LjMzMjAzMSAtMzIuNjAxNTYyIDQwLjc4MTI1IC0zMy44MTI1IEMgNDAuODEyNSAtMzUuMDUwNzgxIDQwLjgyODEyNSAtMzUuODM1OTM4IDQwLjgyODEyNSAtMzYuMTcxODc1IEMgNDAuODI4MTI1IC0zOS44NDc2NTYgMzkuOTc2NTYyIC00Mi40Mzc1IDM4LjI4MTI1IC00My45Mzc1IEMgMzUuOTY4NzUgLTQ1Ljk3NjU2MiAzMi41MzUxNTYgLTQ3IDI3Ljk4NDM3NSAtNDcgQyAyMy43NDIxODggLTQ3IDIwLjYwOTM3NSAtNDYuMjUzOTA2IDE4LjU3ODEyNSAtNDQuNzY1NjI1IEMgMTYuNTU0Njg4IC00My4yNzM0MzggMTUuMDYyNSAtNDAuNjQ0NTMxIDE0LjA5Mzc1IC0zNi44NzUgTCA1LjI2NTYyNSAtMzguMDc4MTI1IEMgNi4wNjY0MDYgLTQxLjg1OTM3NSA3LjM4MjgxMiAtNDQuOTEwMTU2IDkuMjE4NzUgLTQ3LjIzNDM3NSBDIDExLjA2MjUgLTQ5LjU1NDY4OCAxMy43MjI2NTYgLTUxLjM0Mzc1IDE3LjIwMzEyNSAtNTIuNTkzNzUgQyAyMC42Nzk2ODggLTUzLjg1MTU2MiAyNC43MTA5MzggLTU0LjQ4NDM3NSAyOS4yOTY4NzUgLTU0LjQ4NDM3NSBDIDMzLjg0NzY1NiAtNTQuNDg0Mzc1IDM3LjUzOTA2MiAtNTMuOTQ1MzEyIDQwLjM3NSAtNTIuODc1IEMgNDMuMjE4NzUgLTUxLjgwMDc4MSA0NS4zMDQ2ODggLTUwLjQ1MzEyNSA0Ni42NDA2MjUgLTQ4LjgyODEyNSBDIDQ3Ljk4NDM3NSAtNDcuMjEwOTM4IDQ4LjkyNTc4MSAtNDUuMTY0MDYyIDQ5LjQ2ODc1IC00Mi42ODc1IEMgNDkuNzU3ODEyIC00MS4xNDQ1MzEgNDkuOTA2MjUgLTM4LjM2NzE4OCA0OS45MDYyNSAtMzQuMzU5Mzc1IEwgNDkuOTA2MjUgLTIyLjMyODEyNSBDIDQ5LjkwNjI1IC0xMy45Mjk2ODggNTAuMDk3NjU2IC04LjYxNzE4OCA1MC40ODQzNzUgLTYuMzkwNjI1IEMgNTAuODY3MTg4IC00LjE3MTg3NSA1MS42Mjg5MDYgLTIuMDM5MDYyIDUyLjc2NTYyNSAwIEwgNDMuMzQzNzUgMCBDIDQyLjQwNjI1IC0xLjg3NSA0MS44MDA3ODEgLTQuMDY2NDA2IDQxLjUzMTI1IC02LjU3ODEyNSBaIE0gNDAuNzgxMjUgLTI2LjczNDM3NSBDIDM3LjUgLTI1LjM5ODQzOCAzMi41ODIwMzEgLTI0LjI2NTYyNSAyNi4wMzEyNSAtMjMuMzI4MTI1IEMgMjIuMzIwMzEyIC0yMi43ODUxNTYgMTkuNjk1MzEyIC0yMi4xNzk2ODggMTguMTU2MjUgLTIxLjUxNTYyNSBDIDE2LjYyNSAtMjAuODQ3NjU2IDE1LjQzNzUgLTE5Ljg2NzE4OCAxNC41OTM3NSAtMTguNTc4MTI1IEMgMTMuNzU3ODEyIC0xNy4yOTY4NzUgMTMuMzQzNzUgLTE1Ljg2NzE4OCAxMy4zNDM3NSAtMTQuMjk2ODc1IEMgMTMuMzQzNzUgLTExLjg5MDYyNSAxNC4yNTM5MDYgLTkuODgyODEyIDE2LjA3ODEyNSAtOC4yODEyNSBDIDE3Ljg5ODQzOCAtNi42NzU3ODEgMjAuNTY2NDA2IC01Ljg3NSAyNC4wNzgxMjUgLTUuODc1IEMgMjcuNTU0Njg4IC01Ljg3NSAzMC42NDg0MzggLTYuNjMyODEyIDMzLjM1OTM3NSAtOC4xNTYyNSBDIDM2LjA2NjQwNiAtOS42NzU3ODEgMzguMDU0Njg4IC0xMS43NTM5MDYgMzkuMzI4MTI1IC0xNC4zOTA2MjUgQyA0MC4yOTY4NzUgLTE2LjQyOTY4OCA0MC43ODEyNSAtMTkuNDQxNDA2IDQwLjc4MTI1IC0yMy40MjE4NzUgWiBNIDQwLjc4MTI1IC0yNi43MzQzNzUgIi8+CjwvZz4KPGcgaWQ9ImdseXBoLTAtNSI+CjxwYXRoIGQ9Ik0gNi42NzE4NzUgMCBMIDYuNjcxODc1IC01My4yNjU2MjUgTCAxNC43OTY4NzUgLTUzLjI2NTYyNSBMIDE0Ljc5Njg3NSAtNDUuMjAzMTI1IEMgMTYuODY3MTg4IC00OC45NzI2NTYgMTguNzgxMjUgLTUxLjQ2MDkzOCAyMC41MzEyNSAtNTIuNjcxODc1IEMgMjIuMjg5MDYyIC01My44Nzg5MDYgMjQuMjIyNjU2IC01NC40ODQzNzUgMjYuMzI4MTI1IC01NC40ODQzNzUgQyAyOS4zNzg5MDYgLTU0LjQ4NDM3NSAzMi40NzI2NTYgLTUzLjUwNzgxMiAzNS42MDkzNzUgLTUxLjU2MjUgTCAzMi41IC00My4xODc1IEMgMzAuMjg5MDYyIC00NC40ODgyODEgMjguMDg1OTM4IC00NS4xNDA2MjUgMjUuODkwNjI1IC00NS4xNDA2MjUgQyAyMy45MTAxNTYgLTQ1LjE0MDYyNSAyMi4xMzI4MTIgLTQ0LjU0Njg3NSAyMC41NjI1IC00My4zNTkzNzUgQyAxOC45ODgyODEgLTQyLjE3MTg3NSAxNy44NjcxODggLTQwLjUyMzQzOCAxNy4yMDMxMjUgLTM4LjQyMTg3NSBDIDE2LjIwMzEyNSAtMzUuMjEwOTM4IDE1LjcwMzEyNSAtMzEuNzAzMTI1IDE1LjcwMzEyNSAtMjcuODkwNjI1IEwgMTUuNzAzMTI1IDAgWiBNIDYuNjcxODc1IDAgIi8+CjwvZz4KPC9nPgo8L2RlZnM+Cgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiMwQjBCMEIiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxMDkuMDk3NjU2IDk2Ljc2NTYyNSBMIDE2My44ODY3MTkgOTYuNzY1NjI1IEwgMTYzLjg4NjcxOSA4OC41NDY4NzUgTCAxMDkuMDk3NjU2IDg4LjU0Njg3NSBaIE0gMTA5LjA5NzY1NiA5Ni43NjU2MjUgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iIzBCMEIwQiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDEyMi43OTY4NzUgMjI0LjE1MjM0NCBMIDE1MC4xOTE0MDYgMjI0LjE1MjM0NCBMIDE1MC4xOTE0MDYgMTAwLjg3NSBMIDEyMi43OTY4NzUgMTAwLjg3NSBaIE0gMTIyLjc5Njg3NSAyMjQuMTUyMzQ0ICIvPgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiMwQjBCMEIiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxMDkuMDk3NjU2IDIzNy44NDc2NTYgTCAxNjMuODg2NzE5IDIzNy44NDc2NTYgTCAxNjMuODg2NzE5IDIyOS42Mjg5MDYgTCAxMDkuMDk3NjU2IDIyOS42Mjg5MDYgWiBNIDEwOS4wOTc2NTYgMjM3Ljg0NzY1NiAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjMEIwQjBCIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gOTUuNDAyMzQ0IDI1MS41NDY4NzUgTCAxNzcuNTg1OTM4IDI1MS41NDY4NzUgTCAxNzcuNTg1OTM4IDI0My4zMjgxMjUgTCA5NS40MDIzNDQgMjQzLjMyODEyNSBaIE0gOTUuNDAyMzQ0IDI1MS41NDY4NzUgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iIzBCMEIwQiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDgxLjcwMzEyNSAyNjUuMjQyMTg4IEwgMTkxLjI4NTE1NiAyNjUuMjQyMTg4IEwgMTkxLjI4NTE1NiAyNTcuMDI3MzQ0IEwgODEuNzAzMTI1IDI1Ny4wMjczNDQgWiBNIDgxLjcwMzEyNSAyNjUuMjQyMTg4ICIvPgo8ZyBmaWxsPSIjMEIwQjBCIiBmaWxsLW9wYWNpdHk9IjEiPgo8dXNlIHhsaW5rOmhyZWY9IiNnbHlwaC0wLTAiIHg9IjIyNS41MjcxNTQiIHk9IjIwNC45NzQ5NTIiLz4KPHVzZSB4bGluazpocmVmPSIjZ2x5cGgtMC0xIiB4PSIyNTQuMDY1ODg5IiB5PSIyMDQuOTc0OTUyIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2dseXBoLTAtMiIgeD0iMzExLjE2MzkwNSIgeT0iMjA0Ljk3NDk1MiIvPgo8dXNlIHhsaW5rOmhyZWY9IiNnbHlwaC0wLTMiIHg9IjM2OC4yNjE5MjIiIHk9IjIwNC45NzQ5NTIiLz4KPHVzZSB4bGluazpocmVmPSIjZ2x5cGgtMC00IiB4PSI0MjUuMzU5OTM4IiB5PSIyMDQuOTc0OTUyIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2dseXBoLTAtNSIgeD0iNDgyLjQ1Nzk1NCIgeT0iMjA0Ljk3NDk1MiIvPgo8L2c+Cjwvc3ZnPgo=" alt="fundar" width="176" height="72" />
+    <a class="cta-topo" href="#diagnostico">fazer o diagnóstico</a>
+  </div>
+</header>
+
+<div class="hero dark">
+  <div class="wrap hero-in">
+    <img class="logo-b" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSI4MS43IDg4LjUgNDM0IDE3Ni44Ij4KPGRlZnM+CjxnPgo8ZyBpZD0iZ2x5cGgtMC0wIj4KPHBhdGggZD0iTSA4LjkyMTg3NSAwIEwgOC45MjE4NzUgLTQ2LjI1IEwgMC45NTMxMjUgLTQ2LjI1IEwgMC45NTMxMjUgLTUzLjI2NTYyNSBMIDguOTIxODc1IC01My4yNjU2MjUgTCA4LjkyMTg3NSAtNTguOTM3NSBDIDguOTIxODc1IC02Mi41MTk1MzEgOS4yMzgyODEgLTY1LjE3OTY4OCA5Ljg3NSAtNjYuOTIxODc1IEMgMTAuNzUgLTY5LjI1MzkwNiAxMi4yODEyNSAtNzEuMTQ4NDM4IDE0LjQ2ODc1IC03Mi42MDkzNzUgQyAxNi42NTYyNSAtNzQuMDY2NDA2IDE5LjcyMjY1NiAtNzQuNzk2ODc1IDIzLjY3MTg3NSAtNzQuNzk2ODc1IEMgMjYuMjEwOTM4IC03NC43OTY4NzUgMjkuMDIzNDM4IC03NC40OTIxODggMzIuMTA5Mzc1IC03My44OTA2MjUgTCAzMC43NSAtNjYuMDE1NjI1IEMgMjguODc1IC02Ni4zNDc2NTYgMjcuMTAxNTYyIC02Ni41MTU2MjUgMjUuNDM3NSAtNjYuNTE1NjI1IEMgMjIuNjg3NSAtNjYuNTE1NjI1IDIwLjc0MjE4OCAtNjUuOTI1NzgxIDE5LjYwOTM3NSAtNjQuNzUgQyAxOC40NzI2NTYgLTYzLjU4MjAzMSAxNy45MDYyNSAtNjEuMzk0NTMxIDE3LjkwNjI1IC01OC4xODc1IEwgMTcuOTA2MjUgLTUzLjI2NTYyNSBMIDI4LjI5Njg3NSAtNTMuMjY1NjI1IEwgMjguMjk2ODc1IC00Ni4yNSBMIDE3LjkwNjI1IC00Ni4yNSBMIDE3LjkwNjI1IDAgWiBNIDguOTIxODc1IDAgIi8+CjwvZz4KPGcgaWQ9ImdseXBoLTAtMSI+CjxwYXRoIGQ9Ik0gNDEuNjg3NSAwIEwgNDEuNjg3NSAtNy44MjgxMjUgQyAzNy41MzkwNjIgLTEuODA0Njg4IDMxLjkwNjI1IDEuMjAzMTI1IDI0Ljc4MTI1IDEuMjAzMTI1IEMgMjEuNjMyODEyIDEuMjAzMTI1IDE4LjY5NTMxMiAwLjYwMTU2MiAxNS45Njg3NSAtMC41OTM3NSBDIDEzLjI1IC0xLjgwMDc4MSAxMS4yMjY1NjIgLTMuMzE2NDA2IDkuOTA2MjUgLTUuMTQwNjI1IEMgOC41ODIwMzEgLTYuOTYwOTM4IDcuNjU2MjUgLTkuMTk1MzEyIDcuMTI1IC0xMS44NDM3NSBDIDYuNzU3ODEyIC0xMy42MTMyODEgNi41NzgxMjUgLTE2LjQyMTg3NSA2LjU3ODEyNSAtMjAuMjY1NjI1IEwgNi41NzgxMjUgLTUzLjI2NTYyNSBMIDE1LjU5Mzc1IC01My4yNjU2MjUgTCAxNS41OTM3NSAtMjMuNzM0Mzc1IEMgMTUuNTkzNzUgLTE5LjAxNTYyNSAxNS43ODEyNSAtMTUuODM1OTM4IDE2LjE1NjI1IC0xNC4yMDMxMjUgQyAxNi43MTg3NSAtMTEuODI4MTI1IDE3LjkxNDA2MiAtOS45NjA5MzggMTkuNzUgLTguNjA5Mzc1IEMgMjEuNTkzNzUgLTcuMjUzOTA2IDIzLjg3NSAtNi41NzgxMjUgMjYuNTkzNzUgLTYuNTc4MTI1IEMgMjkuMzAwNzgxIC02LjU3ODEyNSAzMS44MzU5MzggLTcuMjY5NTMxIDM0LjIwMzEyNSAtOC42NTYyNSBDIDM2LjU3ODEyNSAtMTAuMDM5MDYyIDM4LjI1NzgxMiAtMTEuOTI1NzgxIDM5LjI1IC0xNC4zMTI1IEMgNDAuMjM4MjgxIC0xNi43MDcwMzEgNDAuNzM0Mzc1IC0yMC4xNzk2ODggNDAuNzM0Mzc1IC0yNC43MzQzNzUgTCA0MC43MzQzNzUgLTUzLjI2NTYyNSBMIDQ5Ljc2NTYyNSAtNTMuMjY1NjI1IEwgNDkuNzY1NjI1IDAgWiBNIDQxLjY4NzUgMCAiLz4KPC9nPgo8ZyBpZD0iZ2x5cGgtMC0yIj4KPHBhdGggZD0iTSA2Ljc2NTYyNSAwIEwgNi43NjU2MjUgLTUzLjI2NTYyNSBMIDE0LjkwNjI1IC01My4yNjU2MjUgTCAxNC45MDYyNSAtNDUuNzAzMTI1IEMgMTguODEyNSAtNTEuNTU0Njg4IDI0LjQ2MDkzOCAtNTQuNDg0Mzc1IDMxLjg1OTM3NSAtNTQuNDg0Mzc1IEMgMzUuMDY2NDA2IC01NC40ODQzNzUgMzguMDE1NjI1IC01My45MDYyNSA0MC43MDMxMjUgLTUyLjc1IEMgNDMuMzk4NDM4IC01MS41OTM3NSA0NS40MTQwNjIgLTUwLjA3ODEyNSA0Ni43NSAtNDguMjAzMTI1IEMgNDguMDkzNzUgLTQ2LjMyODEyNSA0OS4wMzEyNSAtNDQuMTAxNTYyIDQ5LjU2MjUgLTQxLjUzMTI1IEMgNDkuODk0NTMxIC0zOS44NjMyODEgNTAuMDYyNSAtMzYuOTM3NSA1MC4wNjI1IC0zMi43NSBMIDUwLjA2MjUgMCBMIDQxLjAzMTI1IDAgTCA0MS4wMzEyNSAtMzIuNDA2MjUgQyA0MS4wMzEyNSAtMzYuMDgyMDMxIDQwLjY3NTc4MSAtMzguODMyMDMxIDM5Ljk2ODc1IC00MC42NTYyNSBDIDM5LjI2OTUzMSAtNDIuNDc2NTYyIDM4LjAyMzQzOCAtNDMuOTI5Njg4IDM2LjIzNDM3NSAtNDUuMDE1NjI1IEMgMzQuNDUzMTI1IC00Ni4xMDkzNzUgMzIuMzU5Mzc1IC00Ni42NTYyNSAyOS45NTMxMjUgLTQ2LjY1NjI1IEMgMjYuMDk3NjU2IC00Ni42NTYyNSAyMi43NzM0MzggLTQ1LjQyOTY4OCAxOS45ODQzNzUgLTQyLjk4NDM3NSBDIDE3LjE5MTQwNiAtNDAuNTQ2ODc1IDE1Ljc5Njg3NSAtMzUuOTE0MDYyIDE1Ljc5Njg3NSAtMjkuMDkzNzUgTCAxNS43OTY4NzUgMCBaIE0gNi43NjU2MjUgMCAiLz4KPC9nPgo8ZyBpZD0iZ2x5cGgtMC0zIj4KPHBhdGggZD0iTSA0MS4zMjgxMjUgMCBMIDQxLjMyODEyNSAtNi43MTg3NSBDIDM3Ljk1MzEyNSAtMS40Mzc1IDMyLjk4ODI4MSAxLjIwMzEyNSAyNi40Mzc1IDEuMjAzMTI1IEMgMjIuMTg3NSAxLjIwMzEyNSAxOC4yODEyNSAwLjAzNTE1NjIgMTQuNzE4NzUgLTIuMjk2ODc1IEMgMTEuMTU2MjUgLTQuNjQwNjI1IDguMzk0NTMxIC03LjkxMDE1NiA2LjQzNzUgLTEyLjEwOTM3NSBDIDQuNDg4MjgxIC0xNi4zMDQ2ODggMy41MTU2MjUgLTIxLjEzMjgxMiAzLjUxNTYyNSAtMjYuNTkzNzUgQyAzLjUxNTYyNSAtMzEuOTA2MjUgNC4zOTg0MzggLTM2LjcyNjU2MiA2LjE3MTg3NSAtNDEuMDYyNSBDIDcuOTQxNDA2IC00NS4zOTQ1MzEgMTAuNTk3NjU2IC00OC43MTA5MzggMTQuMTQwNjI1IC01MS4wMTU2MjUgQyAxNy42OTE0MDYgLTUzLjMyODEyNSAyMS42NTYyNSAtNTQuNDg0Mzc1IDI2LjAzMTI1IC01NC40ODQzNzUgQyAyOS4yMzgyODEgLTU0LjQ4NDM3NSAzMi4wOTc2NTYgLTUzLjgwNDY4OCAzNC42MDkzNzUgLTUyLjQ1MzEyNSBDIDM3LjExNzE4OCAtNTEuMDk3NjU2IDM5LjE2MDE1NiAtNDkuMzMyMDMxIDQwLjczNDM3NSAtNDcuMTU2MjUgTCA0MC43MzQzNzUgLTczLjU0Njg3NSBMIDQ5LjcxODc1IC03My41NDY4NzUgTCA0OS43MTg3NSAwIFogTSAxMi43OTY4NzUgLTI2LjU5Mzc1IEMgMTIuNzk2ODc1IC0xOS43Njk1MzEgMTQuMjM0Mzc1IC0xNC42NjQwNjIgMTcuMTA5Mzc1IC0xMS4yODEyNSBDIDE5Ljk4NDM3NSAtNy45MDYyNSAyMy4zNzUgLTYuMjE4NzUgMjcuMjgxMjUgLTYuMjE4NzUgQyAzMS4yMjY1NjIgLTYuMjE4NzUgMzQuNTgyMDMxIC03LjgzMjAzMSAzNy4zNDM3NSAtMTEuMDYyNSBDIDQwLjEwMTU2MiAtMTQuMjg5MDYyIDQxLjQ4NDM3NSAtMTkuMjEwOTM4IDQxLjQ4NDM3NSAtMjUuODI4MTI1IEMgNDEuNDg0Mzc1IC0zMy4xMTcxODggNDAuMDc4MTI1IC0zOC40Njg3NSAzNy4yNjU2MjUgLTQxLjg3NSBDIDM0LjQ2MDkzOCAtNDUuMjg5MDYyIDMxLjAwMzkwNiAtNDcgMjYuODkwNjI1IC00NyBDIDIyLjg3ODkwNiAtNDcgMTkuNTIzNDM4IC00NS4zNTkzNzUgMTYuODI4MTI1IC00Mi4wNzgxMjUgQyAxNC4xNDA2MjUgLTM4LjgwNDY4OCAxMi43OTY4NzUgLTMzLjY0NDUzMSAxMi43OTY4NzUgLTI2LjU5Mzc1IFogTSAxMi43OTY4NzUgLTI2LjU5Mzc1ICIvPgo8L2c+CjxnIGlkPSJnbHlwaC0wLTQiPgo8cGF0aCBkPSJNIDQxLjUzMTI1IC02LjU3ODEyNSBDIDM4LjE4NzUgLTMuNzM0Mzc1IDM0Ljk2ODc1IC0xLjcyMjY1NiAzMS44NzUgLTAuNTQ2ODc1IEMgMjguNzgxMjUgMC42MTcxODggMjUuNDYwOTM4IDEuMjAzMTI1IDIxLjkyMTg3NSAxLjIwMzEyNSBDIDE2LjA2NjQwNiAxLjIwMzEyNSAxMS41NjY0MDYgLTAuMjIyNjU2IDguNDIxODc1IC0zLjA3ODEyNSBDIDUuMjg1MTU2IC01Ljk0MTQwNiAzLjcxODc1IC05LjU5NzY1NiAzLjcxODc1IC0xNC4wNDY4NzUgQyAzLjcxODc1IC0xNi42NDg0MzggNC4zMTI1IC0xOS4wMzEyNSA1LjUgLTIxLjE4NzUgQyA2LjY4NzUgLTIzLjM0Mzc1IDguMjM4MjgxIC0yNS4wNzAzMTIgMTAuMTU2MjUgLTI2LjM3NSBDIDEyLjA4MjAzMSAtMjcuNjg3NSAxNC4yNSAtMjguNjc1NzgxIDE2LjY1NjI1IC0yOS4zNDM3NSBDIDE4LjQyNTc4MSAtMjkuODEyNSAyMS4xMDE1NjIgLTMwLjI2NTYyNSAyNC42ODc1IC0zMC43MDMxMjUgQyAzMS45Njg3NSAtMzEuNTY2NDA2IDM3LjMzMjAzMSAtMzIuNjAxNTYyIDQwLjc4MTI1IC0zMy44MTI1IEMgNDAuODEyNSAtMzUuMDUwNzgxIDQwLjgyODEyNSAtMzUuODM1OTM4IDQwLjgyODEyNSAtMzYuMTcxODc1IEMgNDAuODI4MTI1IC0zOS44NDc2NTYgMzkuOTc2NTYyIC00Mi40Mzc1IDM4LjI4MTI1IC00My45Mzc1IEMgMzUuOTY4NzUgLTQ1Ljk3NjU2MiAzMi41MzUxNTYgLTQ3IDI3Ljk4NDM3NSAtNDcgQyAyMy43NDIxODggLTQ3IDIwLjYwOTM3NSAtNDYuMjUzOTA2IDE4LjU3ODEyNSAtNDQuNzY1NjI1IEMgMTYuNTU0Njg4IC00My4yNzM0MzggMTUuMDYyNSAtNDAuNjQ0NTMxIDE0LjA5Mzc1IC0zNi44NzUgTCA1LjI2NTYyNSAtMzguMDc4MTI1IEMgNi4wNjY0MDYgLTQxLjg1OTM3NSA3LjM4MjgxMiAtNDQuOTEwMTU2IDkuMjE4NzUgLTQ3LjIzNDM3NSBDIDExLjA2MjUgLTQ5LjU1NDY4OCAxMy43MjI2NTYgLTUxLjM0Mzc1IDE3LjIwMzEyNSAtNTIuNTkzNzUgQyAyMC42Nzk2ODggLTUzLjg1MTU2MiAyNC43MTA5MzggLTU0LjQ4NDM3NSAyOS4yOTY4NzUgLTU0LjQ4NDM3NSBDIDMzLjg0NzY1NiAtNTQuNDg0Mzc1IDM3LjUzOTA2MiAtNTMuOTQ1MzEyIDQwLjM3NSAtNTIuODc1IEMgNDMuMjE4NzUgLTUxLjgwMDc4MSA0NS4zMDQ2ODggLTUwLjQ1MzEyNSA0Ni42NDA2MjUgLTQ4LjgyODEyNSBDIDQ3Ljk4NDM3NSAtNDcuMjEwOTM4IDQ4LjkyNTc4MSAtNDUuMTY0MDYyIDQ5LjQ2ODc1IC00Mi42ODc1IEMgNDkuNzU3ODEyIC00MS4xNDQ1MzEgNDkuOTA2MjUgLTM4LjM2NzE4OCA0OS45MDYyNSAtMzQuMzU5Mzc1IEwgNDkuOTA2MjUgLTIyLjMyODEyNSBDIDQ5LjkwNjI1IC0xMy45Mjk2ODggNTAuMDk3NjU2IC04LjYxNzE4OCA1MC40ODQzNzUgLTYuMzkwNjI1IEMgNTAuODY3MTg4IC00LjE3MTg3NSA1MS42Mjg5MDYgLTIuMDM5MDYyIDUyLjc2NTYyNSAwIEwgNDMuMzQzNzUgMCBDIDQyLjQwNjI1IC0xLjg3NSA0MS44MDA3ODEgLTQuMDY2NDA2IDQxLjUzMTI1IC02LjU3ODEyNSBaIE0gNDAuNzgxMjUgLTI2LjczNDM3NSBDIDM3LjUgLTI1LjM5ODQzOCAzMi41ODIwMzEgLTI0LjI2NTYyNSAyNi4wMzEyNSAtMjMuMzI4MTI1IEMgMjIuMzIwMzEyIC0yMi43ODUxNTYgMTkuNjk1MzEyIC0yMi4xNzk2ODggMTguMTU2MjUgLTIxLjUxNTYyNSBDIDE2LjYyNSAtMjAuODQ3NjU2IDE1LjQzNzUgLTE5Ljg2NzE4OCAxNC41OTM3NSAtMTguNTc4MTI1IEMgMTMuNzU3ODEyIC0xNy4yOTY4NzUgMTMuMzQzNzUgLTE1Ljg2NzE4OCAxMy4zNDM3NSAtMTQuMjk2ODc1IEMgMTMuMzQzNzUgLTExLjg5MDYyNSAxNC4yNTM5MDYgLTkuODgyODEyIDE2LjA3ODEyNSAtOC4yODEyNSBDIDE3Ljg5ODQzOCAtNi42NzU3ODEgMjAuNTY2NDA2IC01Ljg3NSAyNC4wNzgxMjUgLTUuODc1IEMgMjcuNTU0Njg4IC01Ljg3NSAzMC42NDg0MzggLTYuNjMyODEyIDMzLjM1OTM3NSAtOC4xNTYyNSBDIDM2LjA2NjQwNiAtOS42NzU3ODEgMzguMDU0Njg4IC0xMS43NTM5MDYgMzkuMzI4MTI1IC0xNC4zOTA2MjUgQyA0MC4yOTY4NzUgLTE2LjQyOTY4OCA0MC43ODEyNSAtMTkuNDQxNDA2IDQwLjc4MTI1IC0yMy40MjE4NzUgWiBNIDQwLjc4MTI1IC0yNi43MzQzNzUgIi8+CjwvZz4KPGcgaWQ9ImdseXBoLTAtNSI+CjxwYXRoIGQ9Ik0gNi42NzE4NzUgMCBMIDYuNjcxODc1IC01My4yNjU2MjUgTCAxNC43OTY4NzUgLTUzLjI2NTYyNSBMIDE0Ljc5Njg3NSAtNDUuMjAzMTI1IEMgMTYuODY3MTg4IC00OC45NzI2NTYgMTguNzgxMjUgLTUxLjQ2MDkzOCAyMC41MzEyNSAtNTIuNjcxODc1IEMgMjIuMjg5MDYyIC01My44Nzg5MDYgMjQuMjIyNjU2IC01NC40ODQzNzUgMjYuMzI4MTI1IC01NC40ODQzNzUgQyAyOS4zNzg5MDYgLTU0LjQ4NDM3NSAzMi40NzI2NTYgLTUzLjUwNzgxMiAzNS42MDkzNzUgLTUxLjU2MjUgTCAzMi41IC00My4xODc1IEMgMzAuMjg5MDYyIC00NC40ODgyODEgMjguMDg1OTM4IC00NS4xNDA2MjUgMjUuODkwNjI1IC00NS4xNDA2MjUgQyAyMy45MTAxNTYgLTQ1LjE0MDYyNSAyMi4xMzI4MTIgLTQ0LjU0Njg3NSAyMC41NjI1IC00My4zNTkzNzUgQyAxOC45ODgyODEgLTQyLjE3MTg3NSAxNy44NjcxODggLTQwLjUyMzQzOCAxNy4yMDMxMjUgLTM4LjQyMTg3NSBDIDE2LjIwMzEyNSAtMzUuMjEwOTM4IDE1LjcwMzEyNSAtMzEuNzAzMTI1IDE1LjcwMzEyNSAtMjcuODkwNjI1IEwgMTUuNzAzMTI1IDAgWiBNIDYuNjcxODc1IDAgIi8+CjwvZz4KPC9nPgo8L2RlZnM+Cgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxMDkuMDk3NjU2IDk2Ljc2NTYyNSBMIDE2My44ODY3MTkgOTYuNzY1NjI1IEwgMTYzLjg4NjcxOSA4OC41NDY4NzUgTCAxMDkuMDk3NjU2IDg4LjU0Njg3NSBaIE0gMTA5LjA5NzY1NiA5Ni43NjU2MjUgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDEyMi43OTY4NzUgMjI0LjE1MjM0NCBMIDE1MC4xOTE0MDYgMjI0LjE1MjM0NCBMIDE1MC4xOTE0MDYgMTAwLjg3NSBMIDEyMi43OTY4NzUgMTAwLjg3NSBaIE0gMTIyLjc5Njg3NSAyMjQuMTUyMzQ0ICIvPgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxMDkuMDk3NjU2IDIzNy44NDc2NTYgTCAxNjMuODg2NzE5IDIzNy44NDc2NTYgTCAxNjMuODg2NzE5IDIyOS42Mjg5MDYgTCAxMDkuMDk3NjU2IDIyOS42Mjg5MDYgWiBNIDEwOS4wOTc2NTYgMjM3Ljg0NzY1NiAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gOTUuNDAyMzQ0IDI1MS41NDY4NzUgTCAxNzcuNTg1OTM4IDI1MS41NDY4NzUgTCAxNzcuNTg1OTM4IDI0My4zMjgxMjUgTCA5NS40MDIzNDQgMjQzLjMyODEyNSBaIE0gOTUuNDAyMzQ0IDI1MS41NDY4NzUgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDgxLjcwMzEyNSAyNjUuMjQyMTg4IEwgMTkxLjI4NTE1NiAyNjUuMjQyMTg4IEwgMTkxLjI4NTE1NiAyNTcuMDI3MzQ0IEwgODEuNzAzMTI1IDI1Ny4wMjczNDQgWiBNIDgxLjcwMzEyNSAyNjUuMjQyMTg4ICIvPgo8ZyBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiPgo8dXNlIHhsaW5rOmhyZWY9IiNnbHlwaC0wLTAiIHg9IjIyNS41MjcxNTQiIHk9IjIwNC45NzQ5NTIiLz4KPHVzZSB4bGluazpocmVmPSIjZ2x5cGgtMC0xIiB4PSIyNTQuMDY1ODg5IiB5PSIyMDQuOTc0OTUyIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2dseXBoLTAtMiIgeD0iMzExLjE2MzkwNSIgeT0iMjA0Ljk3NDk1MiIvPgo8dXNlIHhsaW5rOmhyZWY9IiNnbHlwaC0wLTMiIHg9IjM2OC4yNjE5MjIiIHk9IjIwNC45NzQ5NTIiLz4KPHVzZSB4bGluazpocmVmPSIjZ2x5cGgtMC00IiB4PSI0MjUuMzU5OTM4IiB5PSIyMDQuOTc0OTUyIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2dseXBoLTAtNSIgeD0iNDgyLjQ1Nzk1NCIgeT0iMjA0Ljk3NDk1MiIvPgo8L2c+Cjwvc3ZnPgo=" alt="" width="220" height="90" />
+    <p class="manifesto">A gente não vende clique.<br />A gente funda base.</p>
+    <h1>Tráfego pago com base sólida.</h1>
+    <p class="sub">Se a sua empresa depende de indicação e não tem um canal previsível de clientes, o problema quase nunca é o anúncio. É a base. Faça o diagnóstico em 5 perguntas e veja, camada por camada, o que está faltando.</p>
+    <div class="hero-acoes">
+      <a class="btn btn-branco" href="#diagnostico">começar o diagnóstico</a>
+      <a class="btn" style="background:#25D366;color:#0B0B0B;margin-left:10px;" href="https://wa.me/5547996085536?text=Ol%C3%A1%2C%20vim%20pelo%20Instagram%20da%20fundar%20e%20quero%20falar%20sobre%20tr%C3%A1fego%20pago." target="_blank" rel="noopener">falar no WhatsApp</a>
+    </div>
+    <p class="nota">5 perguntas · menos de 2 minutos · resultado na hora, sem cadastro.</p>
+    <div class="hero-numeros">
+      <div><strong>4 camadas</strong><span>entender, montar, rodar e acompanhar. Nenhuma etapa pulada.</span></div>
+      <div><strong>30 dias</strong><span>de piloto para montar a base e rodar com acompanhamento.</span></div>
+      <div><strong>15 minutos</strong><span>de conversa no WhatsApp para fechar o seu próximo passo.</span></div>
+    </div>
+  </div>
+</div>
+
+<section class="bloco">
+  <div class="wrap">
+    <p class="rotulo">para quem é</p>
+    <h2 class="titulo">Para quem já vende e quer previsibilidade.</h2>
+    <p class="intro">A Fundar fala com empresários e gestores que já têm produto, serviço e cliente. O trabalho é transformar isso em um caminho até a venda que se repete todo mês.</p>
+    <div class="duas-col">
+      <div class="col">
+        <h3>É para você se</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Você já vende</strong>, mas depende de indicação e do boca a boca.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Você já anunciou</strong> e não sabe dizer o que voltou desse investimento.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Lead chega e some</strong>, porque ninguém responde rápido ou faz follow-up.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Você quer número</strong>, não relatório bonito: quanto entrou, quanto virou venda.</span></li>
+        </ul>
+      </div>
+      <div class="col nao">
+        <h3>Não é para você se</h3>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" fill="none" stroke="#8A8A86" stroke-width="2"/></svg><span>Você procura <strong>resultado garantido</strong> ou promessa de faturamento.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" fill="none" stroke="#8A8A86" stroke-width="2"/></svg><span>Você ainda <strong>não tem oferta pronta</strong> para vender.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" fill="none" stroke="#8A8A86" stroke-width="2"/></svg><span>Você quer só <strong>subir um anúncio</strong>, sem página, sem atendimento e sem processo.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M3 3l12 12M15 3L3 15" fill="none" stroke="#8A8A86" stroke-width="2"/></svg><span>Você não tem <strong>ninguém para responder</strong> os leads que chegarem.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco fundo-pedra" style="padding-top:64px;padding-bottom:64px;">
+  <div class="wrap">
+    <p class="rotulo">o problema</p>
+    <h2 class="titulo">Tráfego sem base é gasto. Tráfego com base é venda.</h2>
+    <p class="intro">Anúncio no ar sem público certo, sem página que converte e sem ninguém para atender o lead é dinheiro queimando. Com base, o mesmo anúncio vira venda. O diagnóstico abaixo mostra em qual camada a sua base está.</p>
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="wrap">
+    <p class="rotulo">o processo</p>
+    <h2 class="titulo">Quatro camadas. Nenhuma pulada.</h2>
+    <div class="passos">
+      <div class="passo">
+        <span class="num">1</span>
+        <h3>entender</h3>
+        <p>Seu negócio, seu cliente e sua oferta. Antes de anunciar, a gente define quem compra, por que compra e o que a sua empresa promete de verdade.</p>
+      </div>
+      <div class="passo">
+        <span class="num">2</span>
+        <h3>montar</h3>
+        <p>A estrutura: campanha, criativo e página. Público, anúncio e destino trabalhando juntos, para o clique ter para onde ir.</p>
+      </div>
+      <div class="passo">
+        <span class="num">3</span>
+        <h3>rodar</h3>
+        <p>O tráfego no Google e na Meta, com verba definida e leitura de número desde a primeira semana. Sem achismo como argumento.</p>
+      </div>
+      <div class="passo">
+        <span class="num">4</span>
+        <h3>acompanhar</h3>
+        <p>Os leads até a venda. Quem responde, em quanto tempo responde e o que virou venda. É aqui que se mede se o tráfego está valendo a pena.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" style="padding-top:8px;">
+  <div class="wrap">
+    <p class="rotulo">piloto de 30 dias</p>
+    <h2 class="titulo">O que entra no piloto.</h2>
+    <div class="piloto-grid">
+      <ul class="piloto-lista">
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Diagnóstico do negócio</strong> — cliente, oferta e concorrência antes de qualquer anúncio.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Estrutura montada</strong> — campanha, criativos e página de destino prontos para receber o lead.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Tráfego rodando</strong> — Google e Meta, com ajustes semanais a partir dos números.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Acompanhamento até a venda</strong> — lead respondido, follow-up e leitura do que virou venda.</span></li>
+        <li><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 9.5 6.5 14 16 3.5" fill="none" stroke="#0B0B0B" stroke-width="2"/></svg><span><strong>Fechamento com número</strong> — ao fim dos 30 dias, você sabe quanto entrou, quanto custou e o que fazer depois.</span></li>
+      </ul>
+      <div class="piloto-fecho dark">
+        <img class="simbolo-b" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIxMjQgODQuOCAxMjggMjA2LjQiPgoKPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gMTU2IDk0LjM5ODQzOCBMIDIyMCA5NC4zOTg0MzggTCAyMjAgODQuODAwNzgxIEwgMTU2IDg0LjgwMDc4MSBaIE0gMTU2IDk0LjM5ODQzOCAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gMTcyIDI0My4xOTkyMTkgTCAyMDQgMjQzLjE5OTIxOSBMIDIwNCA5OS4xOTkyMTkgTCAxNzIgOTkuMTk5MjE5IFogTSAxNzIgMjQzLjE5OTIxOSAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gMTU2IDI1OS4xOTkyMTkgTCAyMjAgMjU5LjE5OTIxOSBMIDIyMCAyNDkuNjAxNTYyIEwgMTU2IDI0OS42MDE1NjIgWiBNIDE1NiAyNTkuMTk5MjE5ICIvPgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxNDAgMjc1LjE5OTIxOSBMIDIzNiAyNzUuMTk5MjE5IEwgMjM2IDI2NS42MDE1NjIgTCAxNDAgMjY1LjYwMTU2MiBaIE0gMTQwIDI3NS4xOTkyMTkgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDEyNCAyOTEuMTk5MjE5IEwgMjUyIDI5MS4xOTkyMTkgTCAyNTIgMjgxLjYwMTU2MiBMIDEyNCAyODEuNjAxNTYyIFogTSAxMjQgMjkxLjE5OTIxOSAiLz4KPC9zdmc+Cg==" alt="" width="32" height="52" />
+        <p><strong>O que a Fundar entrega é processo:</strong> base montada, tráfego rodando e acompanhamento até a venda, com número na mesa.</p>
+        <a class="btn btn-branco" href="#diagnostico">ver o nível da minha base</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco quiz-secao dark" id="diagnostico">
+  <div class="wrap">
+    <p class="rotulo">diagnóstico</p>
+    <h2 class="titulo">Qual é o nível da sua base?</h2>
+    <p class="intro">Responda uma pergunta por vez. No final, você vê o nível da sua base, o que falta em cada uma das 4 camadas e qual é o próximo passo.</p>
+
+    <div class="quiz-caixa" id="quizCaixa" aria-live="polite">
+
+      <!-- início -->
+      <div id="telaInicio" class="quiz-inicio">
+        <div class="quiz-topo"><span class="quiz-etapa">antes de começar</span><span class="quiz-tempo">5 perguntas · 2 min</span></div>
+        <div class="barra"><i style="width:4%"></i></div>
+        <h3 class="pergunta">Cinco respostas. Um retrato honesto da sua base.</h3>
+        <p style="margin-top:12px;">Não existe resposta certa. Existe a sua situação hoje: quanto você investe, onde anuncia, quantos leads chegam e onde eles se perdem.</p>
+        <ul>
+          <li><strong>1.</strong><span>Tipo de negócio</span></li>
+          <li><strong>2.</strong><span>Quanto você investe hoje em tráfego</span></li>
+          <li><strong>3.</strong><span>Se você já anuncia no Google e na Meta</span></li>
+          <li><strong>4.</strong><span>Quantos leads chegam por mês</span></li>
+          <li><strong>5.</strong><span>Qual é o seu maior gargalo hoje</span></li>
+        </ul>
+        <button class="btn btn-preto" id="btnComecar" type="button">começar agora</button>
+      </div>
+
+      <!-- pergunta -->
+      <div id="telaPergunta" hidden>
+        <div class="quiz-topo"><span class="quiz-etapa" id="quizEtapa">pergunta 1 de 5</span><span class="quiz-tempo" id="quizTema"></span></div>
+        <div class="barra"><i id="barraProg"></i></div>
+        <h3 class="pergunta" id="quizPergunta" tabindex="-1"></h3>
+        <p class="ajuda" id="quizAjuda"></p>
+        <div class="opcoes" id="quizOpcoes" role="group"></div>
+        <div class="quiz-nav">
+          <button class="btn-voltar" id="btnVoltar" type="button">
+            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 2 4 8l6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+            voltar
+          </button>
+          <button class="btn btn-preto" id="btnAvancar" type="button" disabled style="opacity:.35">avançar</button>
+        </div>
+      </div>
+
+      <!-- resultado -->
+      <div id="telaResultado" hidden>
+        <div class="quiz-topo"><span class="quiz-etapa">seu resultado</span><span class="quiz-tempo">diagnóstico da base</span></div>
+        <div class="barra"><i style="width:100%"></i></div>
+
+        <div class="res-nivel">
+          <p class="de" id="resDe">nível da sua base</p>
+          <h3 id="resTitulo"></h3>
+          <p id="resTexto"></p>
+          <div class="res-escala" id="resEscala" aria-hidden="true"></div>
+          <div class="res-escala-leg"><span>sem base</span><span>base sólida</span></div>
+        </div>
+
+        <div class="camadas" id="resCamadas"></div>
+
+        <div class="res-proximo">
+          <p class="de">seu próximo passo</p>
+          <p id="resProximo"></p>
+        </div>
+
+        <div class="res-resumo">
+          <h4>suas respostas</h4>
+          <ul id="resResumo"></ul>
+        </div>
+
+        <div class="res-form">
+          <div>
+            <label for="campoNome">seu nome (opcional)</label>
+            <input id="campoNome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" />
+          </div>
+          <div>
+            <label for="campoWhats">seu WhatsApp (opcional)</label>
+            <input id="campoWhats" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000" />
+          </div>
+        </div>
+
+        <div class="res-acoes">
+          <button class="btn btn-whats" id="btnWhats" type="button">
+            <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.1.3.7 1.2 1.6 1.9 1.1.9 2 1.2 2.3 1.3.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
+            pedir diagnóstico de 15 min no WhatsApp
+          </button>
+          <p class="micro" id="whatsMicro">O botão monta a mensagem com o seu resultado. Você confere e envia.</p>
+          <button class="link-refazer" id="btnRefazer" type="button">refazer o diagnóstico</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="bloco">
+  <div class="wrap">
+    <p class="rotulo">valores</p>
+    <h2 class="titulo">Como a Fundar trabalha.</h2>
+    <div class="valores">
+      <div class="valor"><h3>Base antes de escala</h3><p>Nada cresce sem fundamento.</p></div>
+      <div class="valor"><h3>Verdade nos números</h3><p>Só prometemos o que conseguimos medir.</p></div>
+      <div class="valor"><h3>Confiança</h3><p>Palavra dada, prazo e valor cumpridos.</p></div>
+      <div class="valor"><h3>Trabalho bem feito</h3><p>Anúncio, copy, criativo e atendimento no mesmo padrão.</p></div>
+      <div class="valor"><h3>Cliente no centro</h3><p>O lucro do cliente vem antes do nosso.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="dark">
+  <div class="wrap">
+    <img class="logo-b" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSI4MS43IDg4LjUgNDM0IDE3Ni44Ij4KPGRlZnM+CjxnPgo8ZyBpZD0iZ2x5cGgtMC0wIj4KPHBhdGggZD0iTSA4LjkyMTg3NSAwIEwgOC45MjE4NzUgLTQ2LjI1IEwgMC45NTMxMjUgLTQ2LjI1IEwgMC45NTMxMjUgLTUzLjI2NTYyNSBMIDguOTIxODc1IC01My4yNjU2MjUgTCA4LjkyMTg3NSAtNTguOTM3NSBDIDguOTIxODc1IC02Mi41MTk1MzEgOS4yMzgyODEgLTY1LjE3OTY4OCA5Ljg3NSAtNjYuOTIxODc1IEMgMTAuNzUgLTY5LjI1MzkwNiAxMi4yODEyNSAtNzEuMTQ4NDM4IDE0LjQ2ODc1IC03Mi42MDkzNzUgQyAxNi42NTYyNSAtNzQuMDY2NDA2IDE5LjcyMjY1NiAtNzQuNzk2ODc1IDIzLjY3MTg3NSAtNzQuNzk2ODc1IEMgMjYuMjEwOTM4IC03NC43OTY4NzUgMjkuMDIzNDM4IC03NC40OTIxODggMzIuMTA5Mzc1IC03My44OTA2MjUgTCAzMC43NSAtNjYuMDE1NjI1IEMgMjguODc1IC02Ni4zNDc2NTYgMjcuMTAxNTYyIC02Ni41MTU2MjUgMjUuNDM3NSAtNjYuNTE1NjI1IEMgMjIuNjg3NSAtNjYuNTE1NjI1IDIwLjc0MjE4OCAtNjUuOTI1NzgxIDE5LjYwOTM3NSAtNjQuNzUgQyAxOC40NzI2NTYgLTYzLjU4MjAzMSAxNy45MDYyNSAtNjEuMzk0NTMxIDE3LjkwNjI1IC01OC4xODc1IEwgMTcuOTA2MjUgLTUzLjI2NTYyNSBMIDI4LjI5Njg3NSAtNTMuMjY1NjI1IEwgMjguMjk2ODc1IC00Ni4yNSBMIDE3LjkwNjI1IC00Ni4yNSBMIDE3LjkwNjI1IDAgWiBNIDguOTIxODc1IDAgIi8+CjwvZz4KPGcgaWQ9ImdseXBoLTAtMSI+CjxwYXRoIGQ9Ik0gNDEuNjg3NSAwIEwgNDEuNjg3NSAtNy44MjgxMjUgQyAzNy41MzkwNjIgLTEuODA0Njg4IDMxLjkwNjI1IDEuMjAzMTI1IDI0Ljc4MTI1IDEuMjAzMTI1IEMgMjEuNjMyODEyIDEuMjAzMTI1IDE4LjY5NTMxMiAwLjYwMTU2MiAxNS45Njg3NSAtMC41OTM3NSBDIDEzLjI1IC0xLjgwMDc4MSAxMS4yMjY1NjIgLTMuMzE2NDA2IDkuOTA2MjUgLTUuMTQwNjI1IEMgOC41ODIwMzEgLTYuOTYwOTM4IDcuNjU2MjUgLTkuMTk1MzEyIDcuMTI1IC0xMS44NDM3NSBDIDYuNzU3ODEyIC0xMy42MTMyODEgNi41NzgxMjUgLTE2LjQyMTg3NSA2LjU3ODEyNSAtMjAuMjY1NjI1IEwgNi41NzgxMjUgLTUzLjI2NTYyNSBMIDE1LjU5Mzc1IC01My4yNjU2MjUgTCAxNS41OTM3NSAtMjMuNzM0Mzc1IEMgMTUuNTkzNzUgLTE5LjAxNTYyNSAxNS43ODEyNSAtMTUuODM1OTM4IDE2LjE1NjI1IC0xNC4yMDMxMjUgQyAxNi43MTg3NSAtMTEuODI4MTI1IDE3LjkxNDA2MiAtOS45NjA5MzggMTkuNzUgLTguNjA5Mzc1IEMgMjEuNTkzNzUgLTcuMjUzOTA2IDIzLjg3NSAtNi41NzgxMjUgMjYuNTkzNzUgLTYuNTc4MTI1IEMgMjkuMzAwNzgxIC02LjU3ODEyNSAzMS44MzU5MzggLTcuMjY5NTMxIDM0LjIwMzEyNSAtOC42NTYyNSBDIDM2LjU3ODEyNSAtMTAuMDM5MDYyIDM4LjI1NzgxMiAtMTEuOTI1NzgxIDM5LjI1IC0xNC4zMTI1IEMgNDAuMjM4MjgxIC0xNi43MDcwMzEgNDAuNzM0Mzc1IC0yMC4xNzk2ODggNDAuNzM0Mzc1IC0yNC43MzQzNzUgTCA0MC43MzQzNzUgLTUzLjI2NTYyNSBMIDQ5Ljc2NTYyNSAtNTMuMjY1NjI1IEwgNDkuNzY1NjI1IDAgWiBNIDQxLjY4NzUgMCAiLz4KPC9nPgo8ZyBpZD0iZ2x5cGgtMC0yIj4KPHBhdGggZD0iTSA2Ljc2NTYyNSAwIEwgNi43NjU2MjUgLTUzLjI2NTYyNSBMIDE0LjkwNjI1IC01My4yNjU2MjUgTCAxNC45MDYyNSAtNDUuNzAzMTI1IEMgMTguODEyNSAtNTEuNTU0Njg4IDI0LjQ2MDkzOCAtNTQuNDg0Mzc1IDMxLjg1OTM3NSAtNTQuNDg0Mzc1IEMgMzUuMDY2NDA2IC01NC40ODQzNzUgMzguMDE1NjI1IC01My45MDYyNSA0MC43MDMxMjUgLTUyLjc1IEMgNDMuMzk4NDM4IC01MS41OTM3NSA0NS40MTQwNjIgLTUwLjA3ODEyNSA0Ni43NSAtNDguMjAzMTI1IEMgNDguMDkzNzUgLTQ2LjMyODEyNSA0OS4wMzEyNSAtNDQuMTAxNTYyIDQ5LjU2MjUgLTQxLjUzMTI1IEMgNDkuODk0NTMxIC0zOS44NjMyODEgNTAuMDYyNSAtMzYuOTM3NSA1MC4wNjI1IC0zMi43NSBMIDUwLjA2MjUgMCBMIDQxLjAzMTI1IDAgTCA0MS4wMzEyNSAtMzIuNDA2MjUgQyA0MS4wMzEyNSAtMzYuMDgyMDMxIDQwLjY3NTc4MSAtMzguODMyMDMxIDM5Ljk2ODc1IC00MC42NTYyNSBDIDM5LjI2OTUzMSAtNDIuNDc2NTYyIDM4LjAyMzQzOCAtNDMuOTI5Njg4IDM2LjIzNDM3NSAtNDUuMDE1NjI1IEMgMzQuNDUzMTI1IC00Ni4xMDkzNzUgMzIuMzU5Mzc1IC00Ni42NTYyNSAyOS45NTMxMjUgLTQ2LjY1NjI1IEMgMjYuMDk3NjU2IC00Ni42NTYyNSAyMi43NzM0MzggLTQ1LjQyOTY4OCAxOS45ODQzNzUgLTQyLjk4NDM3NSBDIDE3LjE5MTQwNiAtNDAuNTQ2ODc1IDE1Ljc5Njg3NSAtMzUuOTE0MDYyIDE1Ljc5Njg3NSAtMjkuMDkzNzUgTCAxNS43OTY4NzUgMCBaIE0gNi43NjU2MjUgMCAiLz4KPC9nPgo8ZyBpZD0iZ2x5cGgtMC0zIj4KPHBhdGggZD0iTSA0MS4zMjgxMjUgMCBMIDQxLjMyODEyNSAtNi43MTg3NSBDIDM3Ljk1MzEyNSAtMS40Mzc1IDMyLjk4ODI4MSAxLjIwMzEyNSAyNi40Mzc1IDEuMjAzMTI1IEMgMjIuMTg3NSAxLjIwMzEyNSAxOC4yODEyNSAwLjAzNTE1NjIgMTQuNzE4NzUgLTIuMjk2ODc1IEMgMTEuMTU2MjUgLTQuNjQwNjI1IDguMzk0NTMxIC03LjkxMDE1NiA2LjQzNzUgLTEyLjEwOTM3NSBDIDQuNDg4MjgxIC0xNi4zMDQ2ODggMy41MTU2MjUgLTIxLjEzMjgxMiAzLjUxNTYyNSAtMjYuNTkzNzUgQyAzLjUxNTYyNSAtMzEuOTA2MjUgNC4zOTg0MzggLTM2LjcyNjU2MiA2LjE3MTg3NSAtNDEuMDYyNSBDIDcuOTQxNDA2IC00NS4zOTQ1MzEgMTAuNTk3NjU2IC00OC43MTA5MzggMTQuMTQwNjI1IC01MS4wMTU2MjUgQyAxNy42OTE0MDYgLTUzLjMyODEyNSAyMS42NTYyNSAtNTQuNDg0Mzc1IDI2LjAzMTI1IC01NC40ODQzNzUgQyAyOS4yMzgyODEgLTU0LjQ4NDM3NSAzMi4wOTc2NTYgLTUzLjgwNDY4OCAzNC42MDkzNzUgLTUyLjQ1MzEyNSBDIDM3LjExNzE4OCAtNTEuMDk3NjU2IDM5LjE2MDE1NiAtNDkuMzMyMDMxIDQwLjczNDM3NSAtNDcuMTU2MjUgTCA0MC43MzQzNzUgLTczLjU0Njg3NSBMIDQ5LjcxODc1IC03My41NDY4NzUgTCA0OS43MTg3NSAwIFogTSAxMi43OTY4NzUgLTI2LjU5Mzc1IEMgMTIuNzk2ODc1IC0xOS43Njk1MzEgMTQuMjM0Mzc1IC0xNC42NjQwNjIgMTcuMTA5Mzc1IC0xMS4yODEyNSBDIDE5Ljk4NDM3NSAtNy45MDYyNSAyMy4zNzUgLTYuMjE4NzUgMjcuMjgxMjUgLTYuMjE4NzUgQyAzMS4yMjY1NjIgLTYuMjE4NzUgMzQuNTgyMDMxIC03LjgzMjAzMSAzNy4zNDM3NSAtMTEuMDYyNSBDIDQwLjEwMTU2MiAtMTQuMjg5MDYyIDQxLjQ4NDM3NSAtMTkuMjEwOTM4IDQxLjQ4NDM3NSAtMjUuODI4MTI1IEMgNDEuNDg0Mzc1IC0zMy4xMTcxODggNDAuMDc4MTI1IC0zOC40Njg3NSAzNy4yNjU2MjUgLTQxLjg3NSBDIDM0LjQ2MDkzOCAtNDUuMjg5MDYyIDMxLjAwMzkwNiAtNDcgMjYuODkwNjI1IC00NyBDIDIyLjg3ODkwNiAtNDcgMTkuNTIzNDM4IC00NS4zNTkzNzUgMTYuODI4MTI1IC00Mi4wNzgxMjUgQyAxNC4xNDA2MjUgLTM4LjgwNDY4OCAxMi43OTY4NzUgLTMzLjY0NDUzMSAxMi43OTY4NzUgLTI2LjU5Mzc1IFogTSAxMi43OTY4NzUgLTI2LjU5Mzc1ICIvPgo8L2c+CjxnIGlkPSJnbHlwaC0wLTQiPgo8cGF0aCBkPSJNIDQxLjUzMTI1IC02LjU3ODEyNSBDIDM4LjE4NzUgLTMuNzM0Mzc1IDM0Ljk2ODc1IC0xLjcyMjY1NiAzMS44NzUgLTAuNTQ2ODc1IEMgMjguNzgxMjUgMC42MTcxODggMjUuNDYwOTM4IDEuMjAzMTI1IDIxLjkyMTg3NSAxLjIwMzEyNSBDIDE2LjA2NjQwNiAxLjIwMzEyNSAxMS41NjY0MDYgLTAuMjIyNjU2IDguNDIxODc1IC0zLjA3ODEyNSBDIDUuMjg1MTU2IC01Ljk0MTQwNiAzLjcxODc1IC05LjU5NzY1NiAzLjcxODc1IC0xNC4wNDY4NzUgQyAzLjcxODc1IC0xNi42NDg0MzggNC4zMTI1IC0xOS4wMzEyNSA1LjUgLTIxLjE4NzUgQyA2LjY4NzUgLTIzLjM0Mzc1IDguMjM4MjgxIC0yNS4wNzAzMTIgMTAuMTU2MjUgLTI2LjM3NSBDIDEyLjA4MjAzMSAtMjcuNjg3NSAxNC4yNSAtMjguNjc1NzgxIDE2LjY1NjI1IC0yOS4zNDM3NSBDIDE4LjQyNTc4MSAtMjkuODEyNSAyMS4xMDE1NjIgLTMwLjI2NTYyNSAyNC42ODc1IC0zMC43MDMxMjUgQyAzMS45Njg3NSAtMzEuNTY2NDA2IDM3LjMzMjAzMSAtMzIuNjAxNTYyIDQwLjc4MTI1IC0zMy44MTI1IEMgNDAuODEyNSAtMzUuMDUwNzgxIDQwLjgyODEyNSAtMzUuODM1OTM4IDQwLjgyODEyNSAtMzYuMTcxODc1IEMgNDAuODI4MTI1IC0zOS44NDc2NTYgMzkuOTc2NTYyIC00Mi40Mzc1IDM4LjI4MTI1IC00My45Mzc1IEMgMzUuOTY4NzUgLTQ1Ljk3NjU2MiAzMi41MzUxNTYgLTQ3IDI3Ljk4NDM3NSAtNDcgQyAyMy43NDIxODggLTQ3IDIwLjYwOTM3NSAtNDYuMjUzOTA2IDE4LjU3ODEyNSAtNDQuNzY1NjI1IEMgMTYuNTU0Njg4IC00My4yNzM0MzggMTUuMDYyNSAtNDAuNjQ0NTMxIDE0LjA5Mzc1IC0zNi44NzUgTCA1LjI2NTYyNSAtMzguMDc4MTI1IEMgNi4wNjY0MDYgLTQxLjg1OTM3NSA3LjM4MjgxMiAtNDQuOTEwMTU2IDkuMjE4NzUgLTQ3LjIzNDM3NSBDIDExLjA2MjUgLTQ5LjU1NDY4OCAxMy43MjI2NTYgLTUxLjM0Mzc1IDE3LjIwMzEyNSAtNTIuNTkzNzUgQyAyMC42Nzk2ODggLTUzLjg1MTU2MiAyNC43MTA5MzggLTU0LjQ4NDM3NSAyOS4yOTY4NzUgLTU0LjQ4NDM3NSBDIDMzLjg0NzY1NiAtNTQuNDg0Mzc1IDM3LjUzOTA2MiAtNTMuOTQ1MzEyIDQwLjM3NSAtNTIuODc1IEMgNDMuMjE4NzUgLTUxLjgwMDc4MSA0NS4zMDQ2ODggLTUwLjQ1MzEyNSA0Ni42NDA2MjUgLTQ4LjgyODEyNSBDIDQ3Ljk4NDM3NSAtNDcuMjEwOTM4IDQ4LjkyNTc4MSAtNDUuMTY0MDYyIDQ5LjQ2ODc1IC00Mi42ODc1IEMgNDkuNzU3ODEyIC00MS4xNDQ1MzEgNDkuOTA2MjUgLTM4LjM2NzE4OCA0OS45MDYyNSAtMzQuMzU5Mzc1IEwgNDkuOTA2MjUgLTIyLjMyODEyNSBDIDQ5LjkwNjI1IC0xMy45Mjk2ODggNTAuMDk3NjU2IC04LjYxNzE4OCA1MC40ODQzNzUgLTYuMzkwNjI1IEMgNTAuODY3MTg4IC00LjE3MTg3NSA1MS42Mjg5MDYgLTIuMDM5MDYyIDUyLjc2NTYyNSAwIEwgNDMuMzQzNzUgMCBDIDQyLjQwNjI1IC0xLjg3NSA0MS44MDA3ODEgLTQuMDY2NDA2IDQxLjUzMTI1IC02LjU3ODEyNSBaIE0gNDAuNzgxMjUgLTI2LjczNDM3NSBDIDM3LjUgLTI1LjM5ODQzOCAzMi41ODIwMzEgLTI0LjI2NTYyNSAyNi4wMzEyNSAtMjMuMzI4MTI1IEMgMjIuMzIwMzEyIC0yMi43ODUxNTYgMTkuNjk1MzEyIC0yMi4xNzk2ODggMTguMTU2MjUgLTIxLjUxNTYyNSBDIDE2LjYyNSAtMjAuODQ3NjU2IDE1LjQzNzUgLTE5Ljg2NzE4OCAxNC41OTM3NSAtMTguNTc4MTI1IEMgMTMuNzU3ODEyIC0xNy4yOTY4NzUgMTMuMzQzNzUgLTE1Ljg2NzE4OCAxMy4zNDM3NSAtMTQuMjk2ODc1IEMgMTMuMzQzNzUgLTExLjg5MDYyNSAxNC4yNTM5MDYgLTkuODgyODEyIDE2LjA3ODEyNSAtOC4yODEyNSBDIDE3Ljg5ODQzOCAtNi42NzU3ODEgMjAuNTY2NDA2IC01Ljg3NSAyNC4wNzgxMjUgLTUuODc1IEMgMjcuNTU0Njg4IC01Ljg3NSAzMC42NDg0MzggLTYuNjMyODEyIDMzLjM1OTM3NSAtOC4xNTYyNSBDIDM2LjA2NjQwNiAtOS42NzU3ODEgMzguMDU0Njg4IC0xMS43NTM5MDYgMzkuMzI4MTI1IC0xNC4zOTA2MjUgQyA0MC4yOTY4NzUgLTE2LjQyOTY4OCA0MC43ODEyNSAtMTkuNDQxNDA2IDQwLjc4MTI1IC0yMy40MjE4NzUgWiBNIDQwLjc4MTI1IC0yNi43MzQzNzUgIi8+CjwvZz4KPGcgaWQ9ImdseXBoLTAtNSI+CjxwYXRoIGQ9Ik0gNi42NzE4NzUgMCBMIDYuNjcxODc1IC01My4yNjU2MjUgTCAxNC43OTY4NzUgLTUzLjI2NTYyNSBMIDE0Ljc5Njg3NSAtNDUuMjAzMTI1IEMgMTYuODY3MTg4IC00OC45NzI2NTYgMTguNzgxMjUgLTUxLjQ2MDkzOCAyMC41MzEyNSAtNTIuNjcxODc1IEMgMjIuMjg5MDYyIC01My44Nzg5MDYgMjQuMjIyNjU2IC01NC40ODQzNzUgMjYuMzI4MTI1IC01NC40ODQzNzUgQyAyOS4zNzg5MDYgLTU0LjQ4NDM3NSAzMi40NzI2NTYgLTUzLjUwNzgxMiAzNS42MDkzNzUgLTUxLjU2MjUgTCAzMi41IC00My4xODc1IEMgMzAuMjg5MDYyIC00NC40ODgyODEgMjguMDg1OTM4IC00NS4xNDA2MjUgMjUuODkwNjI1IC00NS4xNDA2MjUgQyAyMy45MTAxNTYgLTQ1LjE0MDYyNSAyMi4xMzI4MTIgLTQ0LjU0Njg3NSAyMC41NjI1IC00My4zNTkzNzUgQyAxOC45ODgyODEgLTQyLjE3MTg3NSAxNy44NjcxODggLTQwLjUyMzQzOCAxNy4yMDMxMjUgLTM4LjQyMTg3NSBDIDE2LjIwMzEyNSAtMzUuMjEwOTM4IDE1LjcwMzEyNSAtMzEuNzAzMTI1IDE1LjcwMzEyNSAtMjcuODkwNjI1IEwgMTUuNzAzMTI1IDAgWiBNIDYuNjcxODc1IDAgIi8+CjwvZz4KPC9nPgo8L2RlZnM+Cgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxMDkuMDk3NjU2IDk2Ljc2NTYyNSBMIDE2My44ODY3MTkgOTYuNzY1NjI1IEwgMTYzLjg4NjcxOSA4OC41NDY4NzUgTCAxMDkuMDk3NjU2IDg4LjU0Njg3NSBaIE0gMTA5LjA5NzY1NiA5Ni43NjU2MjUgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDEyMi43OTY4NzUgMjI0LjE1MjM0NCBMIDE1MC4xOTE0MDYgMjI0LjE1MjM0NCBMIDE1MC4xOTE0MDYgMTAwLjg3NSBMIDEyMi43OTY4NzUgMTAwLjg3NSBaIE0gMTIyLjc5Njg3NSAyMjQuMTUyMzQ0ICIvPgo8cGF0aCBmaWxsLXJ1bGU9Im5vbnplcm8iIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMSIgZD0iTSAxMDkuMDk3NjU2IDIzNy44NDc2NTYgTCAxNjMuODg2NzE5IDIzNy44NDc2NTYgTCAxNjMuODg2NzE5IDIyOS42Mjg5MDYgTCAxMDkuMDk3NjU2IDIyOS42Mjg5MDYgWiBNIDEwOS4wOTc2NTYgMjM3Ljg0NzY1NiAiLz4KPHBhdGggZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiIGQ9Ik0gOTUuNDAyMzQ0IDI1MS41NDY4NzUgTCAxNzcuNTg1OTM4IDI1MS41NDY4NzUgTCAxNzcuNTg1OTM4IDI0My4zMjgxMjUgTCA5NS40MDIzNDQgMjQzLjMyODEyNSBaIE0gOTUuNDAyMzQ0IDI1MS41NDY4NzUgIi8+CjxwYXRoIGZpbGwtcnVsZT0ibm9uemVybyIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIxIiBkPSJNIDgxLjcwMzEyNSAyNjUuMjQyMTg4IEwgMTkxLjI4NTE1NiAyNjUuMjQyMTg4IEwgMTkxLjI4NTE1NiAyNTcuMDI3MzQ0IEwgODEuNzAzMTI1IDI1Ny4wMjczNDQgWiBNIDgxLjcwMzEyNSAyNjUuMjQyMTg4ICIvPgo8ZyBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjEiPgo8dXNlIHhsaW5rOmhyZWY9IiNnbHlwaC0wLTAiIHg9IjIyNS41MjcxNTQiIHk9IjIwNC45NzQ5NTIiLz4KPHVzZSB4bGluazpocmVmPSIjZ2x5cGgtMC0xIiB4PSIyNTQuMDY1ODg5IiB5PSIyMDQuOTc0OTUyIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2dseXBoLTAtMiIgeD0iMzExLjE2MzkwNSIgeT0iMjA0Ljk3NDk1MiIvPgo8dXNlIHhsaW5rOmhyZWY9IiNnbHlwaC0wLTMiIHg9IjM2OC4yNjE5MjIiIHk9IjIwNC45NzQ5NTIiLz4KPHVzZSB4bGluazpocmVmPSIjZ2x5cGgtMC00IiB4PSI0MjUuMzU5OTM4IiB5PSIyMDQuOTc0OTUyIi8+Cjx1c2UgeGxpbms6aHJlZj0iI2dseXBoLTAtNSIgeD0iNDgyLjQ1Nzk1NCIgeT0iMjA0Ljk3NDk1MiIvPgo8L2c+Cjwvc3ZnPgo=" alt="fundar" width="157" height="64" />
+    <p class="frase">A gente não vende clique. A gente funda base.</p>
+    <div class="fim">
+      <span>fundar · tráfego pago com base sólida</span>
+      <span>Balneário Camboriú · para todo o Brasil</span>
+      <span>Google · Meta · página · acompanhamento até a venda</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Para direcionar a conversa, preencha com o número da fundar (DDI+DDD+número, só dígitos).
+     Enquanto estiver vazio, o botão abre o compartilhamento do WhatsApp com a mensagem pronta. */
+  var WHATSAPP_NUMBER = "5547996085536";
+
+  var PERGUNTAS = [
+    {
+      id:"negocio", tema:"seu negócio",
+      pergunta:"Qual é o tipo do seu negócio?",
+      ajuda:"A camada 1 muda conforme o que você vende e como o cliente decide.",
+      opcoes:[
+        { v:"imobiliaria", t:"Imobiliária ou corretagem" },
+        { v:"saude", t:"Clínica ou serviço de saúde" },
+        { v:"loja", t:"Loja, comércio ou e-commerce" },
+        { v:"servicos", t:"Serviços ou outro negócio local" }
+      ]
+    },
+    {
+      id:"investimento", tema:"investimento",
+      pergunta:"Quanto você investe hoje em tráfego pago, por mês?",
+      ajuda:"Some Google e Meta. Se nunca investiu, marque a primeira opção, sem problema.",
+      opcoes:[
+        { v:"zero", t:"Não invisto ainda" },
+        { v:"ate1000", t:"Até R$ 1.000 por mês" },
+        { v:"1000a3000", t:"De R$ 1.000 a R$ 3.000 por mês" },
+        { v:"acima3000", t:"Acima de R$ 3.000 por mês" }
+      ]
+    },
+    {
+      id:"canais", tema:"canais",
+      pergunta:"Você já anuncia no Google ou na Meta?",
+      ajuda:"Meta é Instagram e Facebook. Vale anúncio feito por você, por funcionário ou por outra agência.",
+      opcoes:[
+        { v:"nenhum", t:"Não anuncio em nenhum dos dois" },
+        { v:"meta", t:"Só na Meta (Instagram e Facebook)" },
+        { v:"google", t:"Só no Google" },
+        { v:"ambos", t:"Nos dois: Google e Meta" }
+      ]
+    },
+    {
+      id:"leads", tema:"leads",
+      pergunta:"Quantos leads chegam por mês, em média?",
+      ajuda:"Lead é quem chama no WhatsApp, preenche formulário ou pede orçamento. Conte todos os canais.",
+      opcoes:[
+        { v:"0a5", t:"De 0 a 5 leads" },
+        { v:"6a20", t:"De 6 a 20 leads" },
+        { v:"21a50", t:"De 21 a 50 leads" },
+        { v:"50mais", t:"Mais de 50 leads" }
+      ]
+    },
+    {
+      id:"gargalo", tema:"gargalo",
+      pergunta:"Qual é o seu maior gargalo hoje?",
+      ajuda:"Escolha o que mais pesa. É ele que define por onde o seu próximo passo começa.",
+      opcoes:[
+        { v:"sem-lead", t:"Não gero leads suficientes" },
+        { v:"some", t:"Gero leads, mas eles somem ou não respondem" },
+        { v:"nao-vende", t:"Respondo os leads, mas não vira venda" },
+        { v:"nao-sei", t:"Não sei onde está o problema" }
+      ]
+    }
+  ];
+
+  var respostas = {};
+  var atual = 0;
+  var selecionada = null;
+
+  var elInicio = document.getElementById("telaInicio");
+  var elPergunta = document.getElementById("telaPergunta");
+  var elResultado = document.getElementById("telaResultado");
+  var elEtapa = document.getElementById("quizEtapa");
+  var elTema = document.getElementById("quizTema");
+  var elBarra = document.getElementById("barraProg");
+  var elPerg = document.getElementById("quizPergunta");
+  var elAjuda = document.getElementById("quizAjuda");
+  var elOpcoes = document.getElementById("quizOpcoes");
+  var btnVoltar = document.getElementById("btnVoltar");
+  var btnAvancar = document.getElementById("btnAvancar");
+  var letras = ["A","B","C","D"];
+
+  function mostrar(tela){
+    elInicio.hidden = tela !== "inicio";
+    elPergunta.hidden = tela !== "pergunta";
+    elResultado.hidden = tela !== "resultado";
+  }
+
+  function renderPergunta(){
+    var p = PERGUNTAS[atual];
+    selecionada = respostas[p.id] || null;
+    elEtapa.textContent = "pergunta " + (atual+1) + " de " + PERGUNTAS.length;
+    elTema.textContent = p.tema;
+    elBarra.style.width = Math.round(((atual) / PERGUNTAS.length) * 100) + "%";
+    elPerg.textContent = p.pergunta;
+    elAjuda.textContent = p.ajuda;
+    elOpcoes.innerHTML = "";
+    p.opcoes.forEach(function(op, i){
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "opcao" + (selecionada === op.v ? " sel" : "");
+      b.setAttribute("aria-pressed", selecionada === op.v ? "true" : "false");
+      var l = document.createElement("span");
+      l.className = "letra"; l.textContent = letras[i];
+      var t = document.createElement("span");
+      t.textContent = op.t;
+      b.appendChild(l); b.appendChild(t);
+      b.addEventListener("click", function(){
+        selecionada = op.v;
+        var todos = elOpcoes.querySelectorAll(".opcao");
+        todos.forEach(function(x){ x.classList.remove("sel"); x.setAttribute("aria-pressed","false"); });
+        b.classList.add("sel"); b.setAttribute("aria-pressed","true");
+        atualizarAvancar();
+      });
+      elOpcoes.appendChild(b);
+    });
+    btnVoltar.hidden = atual === 0;
+    btnAvancar.textContent = atual === PERGUNTAS.length - 1 ? "ver meu resultado" : "avançar";
+    atualizarAvancar();
+    mostrar("pergunta");
+    elPerg.focus({ preventScroll:true });
+    document.getElementById("quizCaixa").scrollIntoView({ behavior:"smooth", block:"center" });
+  }
+
+  function atualizarAvancar(){
+    var ok = !!selecionada;
+    btnAvancar.disabled = !ok;
+    btnAvancar.style.opacity = ok ? "1" : ".35";
+  }
+
+  document.getElementById("btnComecar").addEventListener("click", function(){
+    atual = 0; renderPergunta();
+  });
+
+  btnAvancar.addEventListener("click", function(){
+    if(!selecionada) return;
+    respostas[PERGUNTAS[atual].id] = selecionada;
+    if(atual < PERGUNTAS.length - 1){ atual++; renderPergunta(); }
+    else { renderResultado(); }
+  });
+
+  btnVoltar.addEventListener("click", function(){
+    if(selecionada) respostas[PERGUNTAS[atual].id] = selecionada;
+    if(atual > 0){ atual--; renderPergunta(); }
+  });
+
+  document.getElementById("btnRefazer").addEventListener("click", function(){
+    respostas = {}; atual = 0; selecionada = null;
+    mostrar("inicio");
+    document.getElementById("diagnostico").scrollIntoView({ behavior:"smooth" });
+  });
+
+  function textoOpcao(pid, v){
+    var p = PERGUNTAS.filter(function(x){ return x.id === pid; })[0];
+    var o = p.opcoes.filter(function(x){ return x.v === v; })[0];
+    return o ? o.t : v;
+  }
+
+  function diagnostico(){
+    var inv = respostas.investimento, can = respostas.canais,
+        leads = respostas.leads, gar = respostas.gargalo;
+
+    /* camada 1 — entender: 0 a 2 */
+    var entender = 0;
+    if(gar !== "nao-sei") entender += 1;
+    if(leads !== "0a5" || gar === "sem-lead") entender += 1;
+    var entenderTxt = {
+      "nao-sei":"Você marcou que não sabe onde está o problema. Sem esse retrato, qualquer anúncio vira chute: a camada 1 começa medindo cliente, oferta e caminho do lead.",
+      "sem-lead":"Você sabe que o problema é gerar lead. Falta fechar a camada 1: quem é o cliente certo e qual oferta faz ele chamar, antes de aumentar verba.",
+      "some":"Você já sabe onde o lead se perde. A camada 1 está identificada, falta transformar esse retrato em critério de público e de anúncio.",
+      "nao-vende":"Você enxerga o gargalo no fechamento. A camada 1 está identificada: o próximo ajuste é alinhar oferta e expectativa do lead que chega."
+    }[gar];
+
+    /* camada 2 — montar: 0 a 2 */
+    var montar = 0;
+    if(inv !== "zero") montar += 1;
+    if(can === "ambos") montar += 1;
+    var montarTxt =
+      inv === "zero" && can === "nenhum"
+        ? "Não há estrutura montada: sem campanha, sem criativo organizado e sem página de destino. É a primeira coisa a construir, antes de rodar qualquer real."
+        : can === "ambos"
+          ? "Você roda nos dois canais. A camada 2 existe, mas precisa de revisão: público, criativo e página trabalhando juntos, não cada um por si."
+          : "Há estrutura parcial: você investe ou anuncia em um canal. Falta completar a camada 2 com página que converte e o segundo canal trabalhando junto.";
+
+    /* camada 3 — rodar: 0 a 2 */
+    var rodar = 0;
+    if(can === "meta" || can === "google") rodar = 1;
+    if(can === "ambos") rodar = 2;
+    if(inv === "zero") rodar = 0;
+    var rodarTxt =
+      rodar === 0
+        ? "O tráfego não está rodando. Sem campanha ativa, não há número para ler nem lead para acompanhar: a camada 3 começa depois da estrutura montada."
+        : rodar === 1
+          ? "Você roda em um canal só (" + (can === "meta" ? "Meta" : "Google") + "). Funciona, mas deixa metade do caminho sem cobertura: quem pesquisa no Google e quem rola o feed são momentos diferentes de compra."
+          : "Você roda no Google e na Meta. A camada 3 está em pé: o trabalho aqui é leitura semanal de número e ajuste de verba pelo que volta, não por achismo.";
+
+    /* camada 4 — acompanhar: 0 a 2 */
+    var acompanhar = 0;
+    if(leads === "21a50" || leads === "50mais") acompanhar += 1;
+    if(gar !== "some" && gar !== "nao-sei" && leads !== "0a5") acompanhar += 1;
+    var acompanharTxt = {
+      "some":"É o seu gargalo declarado: o lead chega e some. A camada 4 é a mais fraca: tempo de resposta e follow-up definidos valem mais que verba nova.",
+      "nao-vende":"Lead chega e é respondido, mas não fecha. A camada 4 precisa de processo: registro de cada lead, motivo de perda e retorno programado.",
+      "sem-lead":"Com " + textoOpcao("leads", leads).toLowerCase() + " por mês, ainda não há volume para acompanhar. A camada 4 se monta junto com a geração: quem responde e em quanto tempo, desde o primeiro lead.",
+      "nao-sei":"Sem saber onde o lead se perde, não há acompanhamento de verdade. A camada 4 começa registrando cada lead, da chegada até a venda ou a perda."
+    }[gar];
+
+    var camadas = [
+      { nome:"entender", nota:entender, txt:entenderTxt },
+      { nome:"montar", nota:montar, txt:montarTxt },
+      { nome:"rodar", nota:rodar, txt:rodarTxt },
+      { nome:"acompanhar", nota:acompanhar, txt:acompanharTxt }
+    ];
+    var total = entender + montar + rodar + acompanhar;
+
+    var nivel, nivelTxt;
+    if(total <= 2){
+      nivel = "Sem base";
+      nivelTxt = "Hoje o seu negócio vende sem estrutura de tráfego. Não é falta de esforço: é falta de fundação. A boa notícia é que base se constrói em camadas, na ordem certa, e o piloto de 30 dias foi feito para isso.";
+    } else if(total <= 5){
+      nivel = "Base incompleta";
+      nivelTxt = "Você já tem parte da estrutura, mas as camadas não trabalham juntas. É o cenário mais comum de quem anuncia e não vê retorno: o dinheiro entra em uma camada e escapa na outra.";
+    } else if(total <= 7){
+      nivel = "Base montada, falta fechar o caminho";
+      nivelTxt = "A estrutura está quase toda em pé. O que separa você de um canal previsível de clientes é fechar a camada mais fraca e acompanhar o lead até a venda, com número.";
+    } else {
+      nivel = "Base sólida";
+      nivelTxt = "Suas quatro camadas estão em pé. O próximo passo não é começar do zero: é otimizar com número, ajustar verba pelo retorno e transformar o tráfego em rotina de venda.";
+    }
+
+    var fraca = camadas[0];
+    camadas.forEach(function(c){ if(c.nota < fraca.nota) fraca = c; });
+    var proximo = {
+      "entender":"Comece pela camada 1: em uma conversa de 15 minutos, a gente mapeia seu cliente, sua oferta e onde o lead se perde hoje. Sem isso, montar campanha é gastar no escuro.",
+      "montar":"Comece pela camada 2: montar campanha, criativo e página de destino trabalhando juntos. Na conversa de 15 minutos, a gente define a estrutura do seu piloto de 30 dias.",
+      "rodar":"Comece pela camada 3: com a estrutura pronta, o tráfego entra no ar no Google e na Meta com verba definida. Na conversa de 15 minutos, a gente fecha canais e verba do piloto.",
+      "acompanhar":"Comece pela camada 4: defina quem responde o lead, em quanto tempo e como faz follow-up. Na conversa de 15 minutos, a gente desenha esse acompanhamento para nenhum lead ficar pelo caminho."
+    }[fraca.nome];
+
+    return { camadas:camadas, total:total, nivel:nivel, nivelTxt:nivelTxt, fraca:fraca, proximo:proximo };
+  }
+
+  var ultimoDiag = null;
+
+  function renderResultado(){
+    var d = diagnostico();
+    ultimoDiag = d;
+    document.getElementById("resTitulo").textContent = d.nivel;
+    document.getElementById("resTexto").textContent = d.nivelTxt;
+
+    var esc = document.getElementById("resEscala");
+    esc.innerHTML = "";
+    for(var i = 0; i < 8; i++){
+      var s = document.createElement("i");
+      if(i < d.total) s.className = "on";
+      esc.appendChild(s);
+    }
+
+    var box = document.getElementById("resCamadas");
+    box.innerHTML = "";
+    d.camadas.forEach(function(c, idx){
+      var st = c.nota === 0 ? ["falta montar","falta"] : c.nota === 1 ? ["pela metade","metade"] : ["em pé","ok"];
+      var row = document.createElement("div");
+      row.className = "camada";
+      var n = document.createElement("span"); n.className = "n"; n.textContent = (idx+1);
+      var h = document.createElement("h4"); h.textContent = c.nome;
+      var s = document.createElement("span"); s.className = "st " + st[1]; s.textContent = st[0];
+      var p = document.createElement("p"); p.textContent = c.txt;
+      row.appendChild(n); row.appendChild(h); row.appendChild(s); row.appendChild(p);
+      box.appendChild(row);
+    });
+
+    document.getElementById("resProximo").textContent = d.proximo;
+
+    var res = document.getElementById("resResumo");
+    res.innerHTML = "";
+    PERGUNTAS.forEach(function(p){
+      var li = document.createElement("li");
+      var a = document.createElement("span"); a.textContent = p.tema;
+      var b = document.createElement("span"); b.textContent = textoOpcao(p.id, respostas[p.id]);
+      li.appendChild(a); li.appendChild(b);
+      res.appendChild(li);
+    });
+
+    mostrar("resultado");
+    document.getElementById("quizCaixa").scrollIntoView({ behavior:"smooth", block:"start" });
+  }
+
+  document.getElementById("btnWhats").addEventListener("click", function(){
+    if(!ultimoDiag) return;
+    var nome = document.getElementById("campoNome").value.trim();
+    var whats = document.getElementById("campoWhats").value.trim();
+    var linhas = [];
+    linhas.push("Oi, fiz o diagnóstico no site da fundar e quero a conversa de 15 minutos.");
+    if(nome) linhas.push("Meu nome: " + nome);
+    if(whats) linhas.push("Meu WhatsApp: " + whats);
+    linhas.push("");
+    linhas.push("Meu resultado: " + ultimoDiag.nivel + " (" + ultimoDiag.total + " de 8)");
+    PERGUNTAS.forEach(function(p){
+      linhas.push("- " + p.tema + ": " + textoOpcao(p.id, respostas[p.id]));
+    });
+    linhas.push("");
+    linhas.push("Camada mais fraca: " + ultimoDiag.fraca.nome);
+    linhas.push("Camadas: " + ultimoDiag.camadas.map(function(c){
+      return c.nome + " " + c.nota + "/2";
+    }).join(" · "));
+    var msg = encodeURIComponent(linhas.join("\n"));
+    var url = WHATSAPP_NUMBER
+      ? "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + msg
+      : "https://api.whatsapp.com/send?text=" + msg;
+    window.open(url, "_blank", "noopener");
+  });
+})();
+</script>
+</body>
+</html>
